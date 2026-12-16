@@ -4,465 +4,267 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Learn the Markets · ZiNRAi University × Powerhouse</title>
-<meta name="claude:search" content="A five-step application funnel for people who find Powerhouse through ads or Instagram: a hook with one easy starting question, a short about-you questionnaire with how they found us, an overview video, a second questionnaire about job, income, budget and time, then an apply-or-not-now choice. Dark navy and electric blue styling with glowing buttons and rising sparks. Also called the ads funnel or cold traffic funnel.">
-<meta name="description" content="Thinking about learning the markets but don't know where to start? Take the 3-minute fit check with ZiNRAi University × Powerhouse.">
+<meta name="claude:search" content="A one-question-at-a-time funnel: a personal intro video, quick tap questions about the visitor, an overview video, a few questions about work, budget and time, then an apply-or-not-now choice with a phone number. Dark navy and electric blue with glowing buttons and rising sparks, like a conference landing page. Also called a referral funnel, ads funnel or application funnel.">
+<meta name="description" content="Watch a short video, answer a few quick taps, and see if ZiNRAi University × Powerhouse is a fit.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#03070f; --bg2:#06101f; --panel:#0a1628; --line:rgba(120,180,255,.16);
-  --blue:#1f8bff; --cyan:#5cc8ff; --glow:rgba(31,139,255,.55);
-  --text:#eef5ff; --muted:#9db2cc; --dim:#6d82a0; --ok:#7fffb2;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{min-height:100%}
-body{background:radial-gradient(ellipse 80% 60% at 80% 0%,rgba(31,139,255,.20),transparent 60%),radial-gradient(ellipse 70% 50% at 0% 100%,rgba(31,139,255,.14),transparent 60%),var(--bg);color:var(--text);font-family:Poppins,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+:root{--bg:#03070f;--line:rgba(120,180,255,.16);--blue:#1f8bff;--cyan:#5cc8ff;--glow:rgba(31,139,255,.55);--text:#eef5ff;--muted:#9db2cc;--dim:#6d82a0;--ok:#7fffb2}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{background:radial-gradient(ellipse 80% 60% at 80% 0%,rgba(31,139,255,.20),transparent 60%),radial-gradient(ellipse 70% 50% at 0% 100%,rgba(31,139,255,.14),transparent 60%),var(--bg);color:var(--text);font-family:Poppins,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
 #fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;mix-blend-mode:screen}
-.display{font-family:Oswald,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:1}
+.display{font-family:Oswald,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:1.02}
+.hidden{display:none!important}
 header{position:relative;z-index:2;border-bottom:1px solid var(--line);background:rgba(3,7,15,.7);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
-header .in{max-width:760px;margin:0 auto;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+header .in{max-width:760px;margin:0 auto;padding:13px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:12px}
 .logo{font-weight:600;letter-spacing:.38em;font-size:14px}
 .logo small{display:block;letter-spacing:.2em;font-size:9px;color:var(--dim);font-weight:500;margin-top:2px}
-.brand{display:flex;align-items:center;gap:12px}
-.brand .x{color:var(--cyan);font-size:16px;font-weight:300;text-shadow:0 0 10px var(--glow)}
+.brand .x{color:var(--cyan);font-weight:300;text-shadow:0 0 10px var(--glow)}
 .brand .ph2{font-family:Oswald,Impact,sans-serif;font-weight:700;letter-spacing:.18em;font-size:15px;background:linear-gradient(180deg,#fff,#9fd4ff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.cobrand{color:var(--cyan);font-size:11px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;margin-bottom:14px;opacity:.9}
-.stepcount{font-size:12px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
-.prog{height:3px;background:rgba(255,255,255,.06)}
-.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));box-shadow:0 0 14px var(--glow);transition:width .6s cubic-bezier(.2,.7,.2,1)}
-main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:34px 18px 80px}
-.step{display:none}
-.step.on{display:block;animation:in .55s cubic-bezier(.2,.7,.2,1)}
-@keyframes in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-.eyebrow{color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin-bottom:12px}
-h1{font-size:clamp(38px,8vw,64px)}
-h2{font-size:clamp(30px,6vw,46px)}
-.lead{color:var(--muted);font-size:17px;margin-top:14px;max-width:620px}
-.lead b{color:#fff}
-.card{margin-top:26px;background:linear-gradient(180deg,rgba(14,32,60,.85),rgba(8,18,36,.92));border:1px solid rgba(110,180,255,.26);border-radius:22px;padding:22px;box-shadow:0 30px 80px -40px rgba(31,139,255,.55)}
-.video{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#020611;border:1px solid var(--line)}
-.video iframe,.video video{position:absolute;inset:0;width:100%;height:100%;border:0}
-.ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;background:radial-gradient(circle at 50% 40%,rgba(31,139,255,.28),transparent 60%)}
-.ph .play{width:74px;height:74px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;background:linear-gradient(180deg,#3aa2ff,#1570e8);box-shadow:0 0 0 10px rgba(31,139,255,.15),0 16px 40px -8px var(--glow);animation:pulse 2.4s ease-in-out infinite}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(31,139,255,.45),0 16px 40px -8px var(--glow)}50%{box-shadow:0 0 0 16px rgba(31,139,255,0),0 16px 40px -8px var(--glow)}}
-.ph p{color:var(--muted);font-size:14px}
-.note{color:var(--dim);font-size:13px;margin-top:12px}
-.q{margin-top:22px}
-.q:first-child{margin-top:0}
-.q h3{font-size:17px;font-weight:600;margin-bottom:12px}
-.opts{display:grid;gap:10px}
-.opts.two{grid-template-columns:1fr 1fr}
-.opts.three{grid-template-columns:1fr 1fr 1fr}
-.opt{position:relative;display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.02);cursor:pointer;font-size:15px;transition:border-color .2s,background .2s,transform .15s}
-.opt:hover{border-color:rgba(92,200,255,.45);transform:translateY(-1px)}
-.opt input{position:absolute;opacity:0;pointer-events:none}
-.opt .box{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid rgba(140,200,255,.5);display:grid;place-items:center;transition:all .2s}
-.opt.multi .box{border-radius:6px}
-.opt.sel{border-color:var(--cyan);background:rgba(31,139,255,.14);box-shadow:0 0 0 1px rgba(92,200,255,.35) inset}
-.opt.sel .box{background:var(--blue);border-color:var(--cyan)}
-.opt.sel .box::after{content:"✓";font-size:12px;font-weight:800;color:#fff}
-.start{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.start .opt{flex-direction:column;justify-content:center;text-align:center;padding:22px 14px;gap:6px}
-.start .opt .box{display:none}
-.start .opt .em{font-size:28px;line-height:1}
-.start .opt b{font-size:17px}
-.start .opt span{font-size:13px;color:var(--muted)}
-label.f{display:block;font-size:14px;color:var(--muted);margin:16px 0 6px}
-input.t,textarea.t{width:100%;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:12px;padding:13px 14px;color:#fff;font:inherit;font-size:16px;outline:none;transition:border-color .2s,box-shadow .2s}
-input.t:focus,textarea.t:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(31,139,255,.25)}
-textarea.t{min-height:90px;resize:vertical}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.nav{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-top:26px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;border-radius:999px;padding:15px 28px;font-size:15px;transition:transform .15s,box-shadow .2s,opacity .2s;cursor:pointer;border:0;font-family:inherit;color:#fff;text-decoration:none}
-.btn-primary{position:relative;overflow:hidden;background:linear-gradient(180deg,#3aa2ff,#1570e8);box-shadow:0 0 0 1px rgba(140,200,255,.45) inset,0 10px 30px -8px var(--glow)}
-.btn-primary::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:shine 3.2s ease-in-out infinite}
-@keyframes shine{0%,55%{left:-60%}100%{left:140%}}
-.btn-primary:hover{transform:translateY(-2px)}
-.btn-primary[disabled]{opacity:.45;cursor:not-allowed;transform:none}
-.btn-ghost{background:transparent;border:1px solid rgba(140,200,255,.35);color:#dcebff}
-.back{background:none;border:0;color:var(--muted);font:inherit;font-size:14px;cursor:pointer;padding:8px 4px}
+.back{background:none;border:0;color:var(--muted);font:inherit;font-size:14px;cursor:pointer;padding:8px 4px;min-height:40px}
 .back:hover{color:#fff}
-.choice{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
-.choice .opt{justify-content:center;text-align:center;flex-direction:column;padding:18px 14px;gap:6px}
-.choice .opt b{font-size:16px}
-.choice .opt span{font-size:12.5px;color:var(--muted)}
-.choice .opt .box{display:none}
-.err{color:#ffb4b4;font-size:14px;margin-top:12px;min-height:1em}
-.hidden{display:none!important}
-.trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.trust span{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:#cfe7ff;background:rgba(31,139,255,.10);border:1px solid rgba(92,200,255,.28);border-radius:999px;padding:7px 14px}
-.trust span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
-.pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}
-.pill{border:1px solid var(--line);border-radius:14px;padding:14px;background:rgba(255,255,255,.02)}
-.pill .n{font-family:Oswald;color:var(--blue);font-size:13px;letter-spacing:.1em}
-.pill b{display:block;font-size:15px;margin-top:4px}
-.pill span{font-size:13px;color:var(--muted)}
-.proof{margin-top:22px}
-.proof h3{font-size:15px;font-weight:600;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
-.wins{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.wins img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:#020611}
-.wins figure{margin:0}
-.slot{position:relative;aspect-ratio:9/16;border-radius:12px;border:1px dashed rgba(92,200,255,.45);background:radial-gradient(circle at 50% 35%,rgba(31,139,255,.30),transparent 65%),linear-gradient(180deg,#0b1a33,#040a16);display:grid;place-items:center;overflow:hidden}
-.slot .pl{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(180deg,#3aa2ff,#1570e8);box-shadow:0 0 0 8px rgba(31,139,255,.15),0 12px 30px -8px var(--glow)}
-.slot .tag{position:absolute;left:10px;right:10px;bottom:10px;font-size:11px;color:#cfe7ff;background:rgba(3,7,15,.65);border-radius:8px;padding:6px 8px;text-align:center}
-.sample{font-size:12px;color:var(--dim);margin-top:10px}
-.wins .wv{display:block;width:100%;aspect-ratio:9/16;border:1px solid var(--line);border-radius:12px;background:#020611}
-.wins figcaption{font-size:12px;color:var(--muted);margin-top:6px}
-.ig{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.02)}
-.ig p{font-size:14px;color:var(--muted)}
-.ig p b{color:#fff;display:block;font-size:15px}
-.ig .btn{padding:10px 18px;font-size:13px}
-.done{text-align:center;padding:20px 0}
-.check{width:86px;height:86px;border-radius:50%;margin:0 auto 20px;display:grid;place-items:center;font-size:40px;background:radial-gradient(circle at 30% 25%,#2f8fff,#0a2a66 70%);box-shadow:0 0 0 4px rgba(92,200,255,.25),0 20px 50px -10px var(--glow);animation:pop .6s cubic-bezier(.2,1.4,.4,1)}
-@keyframes pop{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
-footer{position:relative;z-index:1;text-align:center;color:var(--dim);font-size:12px;padding:0 18px 30px}
-@media (max-width:560px){
-  .opts.two,.opts.three,.row,.pillars{grid-template-columns:1fr}
-  .wins{grid-template-columns:repeat(2,1fr)}
-  .card{padding:18px;border-radius:18px}
-  .nav .btn{flex:1}
-}
-@media (max-width:420px){.brand{gap:8px}.logo{letter-spacing:.28em;font-size:13px}.brand .ph2{font-size:13px;letter-spacing:.12em}.stepcount{font-size:11px}}
-/* step 3: big overview video, compact pillars */
-.step[data-step="3"] .card{width:min(1080px,calc(100vw - 24px));margin-left:50%;transform:translateX(-50%);padding:14px;margin-top:18px}
-.step[data-step="3"] .lead{font-size:15px;margin-top:8px}
-.step[data-step="3"] .video{border-radius:14px;box-shadow:0 0 0 1px rgba(92,200,255,.25),0 24px 60px -20px var(--glow)}
-.pillars{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
-.pill{padding:10px 12px;border-radius:12px}
-.pill .n{display:none}
-.pill b{font-size:14px;margin-top:0}
-.pill span{font-size:12px;line-height:1.35;display:block}
-@media (max-width:560px){
-  .step[data-step="3"] .card{width:calc(100vw - 16px);padding:8px;border-radius:16px}
-  .step[data-step="3"] .lead{display:none}
-  .step[data-step="3"] h2{font-size:28px}
-  .pillars{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
-  .pill{padding:8px 10px}
-  .pill span{display:none}
-}
+.prog{height:3px;background:rgba(255,255,255,.06)}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));box-shadow:0 0 14px var(--glow);transition:width .5s cubic-bezier(.2,.7,.2,1)}
+@media (max-width:420px){.brand{gap:8px}.logo{letter-spacing:.28em;font-size:13px}.brand .ph2{font-size:13px;letter-spacing:.12em}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <canvas id="fx" aria-hidden="true"></canvas>
-
 <header>
   <div class="in">
     <div class="brand"><div class="logo">ZiNRAi<small>UNIVERSITY</small></div><span class="x">×</span><span class="ph2">POWERHOUSE</span></div>
-    <div class="stepcount" id="stepcount">Step 1 of 5</div>
+    <button class="back hidden" id="back">← Back</button>
   </div>
   <div class="prog"><i id="bar"></i></div>
 </header>
 
-<main>
-  <!-- STEP 1: hook + one easy question -->
-  <section class="step on" data-step="1">
-    <div class="cobrand">ZiNRAi University × Powerhouse</div>
-    <div class="eyebrow">Free · 3-minute fit check</div>
-    <h1 class="display">Thinking about learning the markets?</h1>
-    <p class="lead">If you've wanted to learn how to trade and invest but <b>don't know where to start</b>, this is for you. Watch a quick hello, then tell us where you're starting from.</p>
-    <div class="card">
-      <div class="video" id="v1"></div>
-      <div class="trust">
-        <span>Live classes with real educators</span>
-        <span>Beginner friendly</span>
-        <span>A community in your corner</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="q" data-q="exp">
-        <h3>Where are you starting from?</h3>
-        <div class="start">
-          <label class="opt"><input type="radio" name="exp" value="No, I'm brand new"><span class="box"></span><span class="em">🌱</span><b>I'm brand new</b><span>Never traded before</span></label>
-          <label class="opt"><input type="radio" name="exp" value="Yes, I have some"><span class="box"></span><span class="em">📈</span><b>I've traded before</b><span>Some experience already</span></label>
-        </div>
-      </div>
-      <div class="err" data-err="1"></div>
-    </div>
-  </section>
-
-  <!-- STEP 2: questionnaire 1 -->
-  <section class="step" data-step="2">
-    <div class="eyebrow">Step 2 · About you</div>
-    <h2 class="display">Let's get to know you.</h2>
-    <p class="lead">A few quick basics so we know who we're talking to.</p>
-    <div class="card">
-      <div class="row">
-        <div><label class="f" for="fn">First name *</label><input class="t" id="fn" autocomplete="given-name"></div>
-        <div><label class="f" for="ln">Last name</label><input class="t" id="ln" autocomplete="family-name"></div>
-      </div>
-      <div class="row">
-        <div><label class="f" for="city">City *</label><input class="t" id="city" autocomplete="address-level2"></div>
-        <div><label class="f" for="st">State *</label><input class="t" id="st" autocomplete="address-level1"></div>
-      </div>
-      <label class="f" for="ig">Instagram <span style="color:var(--dim)">(optional)</span></label>
-      <input class="t" id="ig" placeholder="@yourhandle" autocapitalize="off" autocorrect="off">
-      <div class="q" data-q="found" style="margin-top:20px">
-        <h3>How did you find us?</h3>
-        <div class="opts three">
-          <label class="opt"><input type="radio" name="found" value="Instagram"><span class="box"></span>Instagram</label>
-          <label class="opt"><input type="radio" name="found" value="An ad"><span class="box"></span>An ad</label>
-          <label class="opt"><input type="radio" name="found" value="TikTok"><span class="box"></span>TikTok</label>
-          <label class="opt"><input type="radio" name="found" value="YouTube"><span class="box"></span>YouTube</label>
-          <label class="opt"><input type="radio" name="found" value="A friend"><span class="box"></span>A friend</label>
-          <label class="opt"><input type="radio" name="found" value="Other"><span class="box"></span>Other</label>
-        </div>
-      </div>
-      <div class="q" data-q="follow" style="margin-top:20px">
-        <h3>Have you been following us for a while?</h3>
-        <div class="opts">
-          <label class="opt"><input type="radio" name="follow" value="Yes, I've been following for a while"><span class="box"></span>Yes, I've been following for a while</label>
-          <label class="opt"><input type="radio" name="follow" value="I just found you"><span class="box"></span>I just found you</label>
-        </div>
-      </div>
-      <div class="q" data-q="age" style="margin-top:20px">
-        <h3>How old are you?</h3>
-        <div class="opts two">
-          <label class="opt"><input type="radio" name="age" value="Under 18"><span class="box"></span>Under 18</label>
-          <label class="opt"><input type="radio" name="age" value="18–24"><span class="box"></span>18–24</label>
-          <label class="opt"><input type="radio" name="age" value="25–34"><span class="box"></span>25–34</label>
-          <label class="opt"><input type="radio" name="age" value="35–44"><span class="box"></span>35–44</label>
-          <label class="opt"><input type="radio" name="age" value="45–54"><span class="box"></span>45–54</label>
-          <label class="opt"><input type="radio" name="age" value="55+"><span class="box"></span>55+</label>
-        </div>
-      </div>
-      <div id="expYes" class="hidden">
-        <div class="q" data-q="howlong"><h3>How long have you been at it?</h3><div class="opts two"><label class="opt"><input type="radio" name="howlong" value="Less than 6 months"><span class="box"></span>Less than 6 months</label><label class="opt"><input type="radio" name="howlong" value="6–12 months"><span class="box"></span>6–12 months</label><label class="opt"><input type="radio" name="howlong" value="1–2 years"><span class="box"></span>1–2 years</label><label class="opt"><input type="radio" name="howlong" value="2+ years"><span class="box"></span>2+ years</label></div></div>
-        <div class="q" data-q="stage"><h3>What stage are you in right now?</h3><div class="opts"><label class="opt"><input type="radio" name="stage" value="Demo or paper trading"><span class="box"></span>Demo or paper trading</label><label class="opt"><input type="radio" name="stage" value="Started a live account, haven't made money yet"><span class="box"></span>Started a live account, haven't made money yet</label><label class="opt"><input type="radio" name="stage" value="Started a prop firm, never got funded"><span class="box"></span>Started a prop firm, never got funded</label><label class="opt"><input type="radio" name="stage" value="Traded live and made a withdrawal"><span class="box"></span>Traded live and made a withdrawal</label><label class="opt"><input type="radio" name="stage" value="Passed a prop firm and got a payout"><span class="box"></span>Passed a prop firm and got a payout</label></div></div>
-        <div class="q" data-q="learned"><h3>Where did you learn? <small style="color:var(--dim);font-weight:400">(pick any)</small></h3><div class="opts two"><label class="opt multi"><input type="checkbox" name="learned" value="YouTube or social media"><span class="box"></span>YouTube or social media</label><label class="opt multi"><input type="checkbox" name="learned" value="Another course or mentor"><span class="box"></span>Another course or mentor</label><label class="opt multi"><input type="checkbox" name="learned" value="Books or self-taught"><span class="box"></span>Books or self-taught</label><label class="opt multi"><input type="checkbox" name="learned" value="Friends or family"><span class="box"></span>Friends or family</label></div></div>
-      </div>
-      <div id="expNo" class="hidden">
-        <div class="q" data-q="why"><h3>Why do you want to learn how to invest or trade?</h3><div class="opts"><label class="opt"><input type="radio" name="whylearn" value="Make a side income"><span class="box"></span>Make a side income</label><label class="opt"><input type="radio" name="whylearn" value="Learn how to move the money I already have"><span class="box"></span>Learn how to move the money I already have</label><label class="opt"><input type="radio" name="whylearn" value="Learn a new skill"><span class="box"></span>Learn a new skill</label><label class="opt"><input type="radio" name="whylearn" value="I don't like what I do now. I want something I can do full-time"><span class="box"></span>I don't like what I do now. I want something I can do full-time</label></div></div>
-      </div>
-      <div class="err" data-err="2"></div>
-    </div>
-    <div class="nav"><button class="back" data-back>← Back</button><button class="btn btn-primary" data-next>Next →</button></div>
-  </section>
-
-  <!-- STEP 3: overview + proof -->
-  <section class="step" data-step="3">
-    <div class="eyebrow">Step 3 · The overview</div>
-    <h2 class="display">Here's how it works.</h2>
-    <p class="lead">ZiNRAi University is an education community. You learn live with real educators, alongside people who started right where you are.</p>
-    <div class="card">
-      <div class="video" id="v2"></div>
-      <div class="pillars">
-        <div class="pill"><div class="n">01</div><b>Trading systems</b><span>A structured way to read the market and manage risk.</span></div>
-        <div class="pill"><div class="n">02</div><b>Stocks &amp; markets</b><span>Explained in plain terms, from the basics up.</span></div>
-        <div class="pill"><div class="n">03</div><b>AI tools</b><span>Save time and stay organized as you learn.</span></div>
-        <div class="pill"><div class="n">04</div><b>Community</b><span>Live sessions, mentors and people in your corner.</span></div>
-      </div>
-      <div class="proof hidden" id="proof">
-        <h3>From our students</h3>
-        <div class="wins" id="wins"></div>
-      </div>
-      <div class="ig hidden" id="igBox">
-        <p><b>@powerhouse.university</b>Students, classes and behind the scenes on Instagram.</p>
-        <a class="btn btn-ghost" id="igLink" target="_blank" rel="noopener">Instagram ↗</a>
-      </div>
-    </div>
-    <div class="nav"><button class="back" data-back>← Back</button><button class="btn btn-primary" data-next>Got it →</button></div>
-  </section>
-
-  <!-- STEP 4: questionnaire 2 -->
-  <section class="step" data-step="4">
-    <div class="eyebrow">Step 4 · Where you're at</div>
-    <h2 class="display">Let's see how this could fit.</h2>
-    <p class="lead">Honest answers help us build the right game plan for you. Everything stays private.</p>
-    <div class="card">
-      <div class="q" data-q="job"><h3>Do you have a job right now?</h3><div class="opts two"><label class="opt"><input type="radio" name="job" value="Yes, full-time"><span class="box"></span>Yes, full-time</label><label class="opt"><input type="radio" name="job" value="Yes, part-time"><span class="box"></span>Yes, part-time</label><label class="opt"><input type="radio" name="job" value="Self-employed"><span class="box"></span>Self-employed</label><label class="opt"><input type="radio" name="job" value="No, not right now"><span class="box"></span>No, not right now</label><label class="opt"><input type="radio" name="job" value="Student"><span class="box"></span>Student</label></div></div>
-      <div class="q" data-q="income"><h3>What's your monthly income, roughly?</h3><div class="opts two"><label class="opt"><input type="radio" name="income" value="Under $1,000"><span class="box"></span>Under $1,000</label><label class="opt"><input type="radio" name="income" value="$1,000–$2,500"><span class="box"></span>$1,000–$2,500</label><label class="opt"><input type="radio" name="income" value="$2,500–$5,000"><span class="box"></span>$2,500–$5,000</label><label class="opt"><input type="radio" name="income" value="$5,000+"><span class="box"></span>$5,000+</label><label class="opt"><input type="radio" name="income" value="Prefer not to say"><span class="box"></span>Prefer not to say</label></div></div>
-      <div class="q" data-q="living"><h3>Do you live on your own?</h3><div class="opts two"><label class="opt"><input type="radio" name="living" value="Yes, on my own"><span class="box"></span>Yes, on my own</label><label class="opt"><input type="radio" name="living" value="With family"><span class="box"></span>With family</label><label class="opt"><input type="radio" name="living" value="With roommates or a partner"><span class="box"></span>With roommates or a partner</label></div></div>
-      <div class="q" data-q="bills"><h3>Do you have your own bills and expenses?</h3><div class="opts two"><label class="opt"><input type="radio" name="bills" value="Yes, I cover my own"><span class="box"></span>Yes, I cover my own</label><label class="opt"><input type="radio" name="bills" value="Some of them"><span class="box"></span>Some of them</label><label class="opt"><input type="radio" name="bills" value="No, not really"><span class="box"></span>No, not really</label></div></div>
-      <div class="q" data-q="budget"><h3>Getting started takes a minimum of $300 to set you up with everything. Is that something you could start with?</h3><div class="opts"><label class="opt"><input type="radio" name="budget" value="Yes, I can start with $300+"><span class="box"></span>Yes, I can start with $300+</label><label class="opt"><input type="radio" name="budget" value="Yes, I'd need a little time"><span class="box"></span>Yes, I'd need a little time</label><label class="opt"><input type="radio" name="budget" value="Not right now"><span class="box"></span>Not right now</label></div></div>
-      <div class="q" data-q="time"><h3>How much time could you give to learning each week?</h3><div class="opts"><label class="opt"><input type="radio" name="time" value="A little bit"><span class="box"></span>A little bit</label><label class="opt"><input type="radio" name="time" value="A decent amount"><span class="box"></span>A decent amount</label><label class="opt"><input type="radio" name="time" value="As much as it takes"><span class="box"></span>As much as it takes</label></div></div>
-      <div class="err" data-err="4"></div>
-    </div>
-    <div class="nav"><button class="back" data-back>← Back</button><button class="btn btn-primary" data-next>Last step →</button></div>
-  </section>
-
-  <!-- STEP 5: apply -->
-  <section class="step" data-step="5">
-    <div class="eyebrow">Step 5 · Your decision</div>
-    <h2 class="display">Is this for you?</h2>
-    <p class="lead">Either answer is completely fine. If it's a yes, someone from Powerhouse will reach out shortly to build a game plan with you and see how this can fit your life.</p>
-    <div class="card">
-      <div class="q" data-q="decision">
-        <div class="choice">
-          <label class="opt"><input type="radio" name="decision" value="Interested"><span class="box"></span><b>Yes, I'm interested 🙌</b><span>Apply and we'll reach out</span></label>
-          <label class="opt"><input type="radio" name="decision" value="Not right now"><span class="box"></span><b>Not right now</b><span>Thanks for looking</span></label>
-        </div>
-      </div>
-      <div id="contact">
-        <div id="yesOnly">
-          <div class="row">
-            <div><label class="f" for="ph">Phone *</label><input class="t" id="ph" type="tel" autocomplete="tel" inputmode="tel"></div>
-            <div><label class="f" for="em">Email</label><input class="t" id="em" type="email" autocomplete="email"></div>
-          </div>
-        </div>
-        <label class="f" for="why">Anything you'd like us to know? <span style="color:var(--dim)">(optional)</span></label>
-        <textarea class="t" id="why" maxlength="500"></textarea>
-        <p class="note">By submitting, you agree we can contact you about ZiNRAi University. We never share your info. Education only, not financial advice.</p>
-      </div>
-      <div class="err" id="err"></div>
-    </div>
-    <div class="nav"><button class="back" data-back>← Back</button><button class="btn btn-primary" id="submit">Submit →</button></div>
-  </section>
-
-  <!-- DONE -->
-  <section class="step" data-step="6">
-    <div class="done">
-      <div class="check">✓</div>
-      <h2 class="display" id="doneH">You're all set.</h2>
-      <p class="lead" id="doneP" style="margin-left:auto;margin-right:auto"></p>
-    </div>
-  </section>
-</main>
-
+<style>
+main{position:relative;z-index:1;flex:1;width:100%;max-width:760px;margin:0 auto;padding:30px 18px 60px}
+.screen{animation:in .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.pill{display:inline-flex;align-items:center;gap:10px;background:rgba(31,139,255,.12);border:1px solid rgba(92,200,255,.4);color:#cfe7ff;border-radius:999px;padding:7px 15px;font-size:14px;margin-bottom:18px}
+.pill .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok)}
+.eyebrow{color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin-bottom:10px}
+h1{font-size:clamp(36px,8vw,60px)}
+h2{font-size:clamp(28px,6.5vw,44px)}
+.lead{color:var(--muted);font-size:16px;margin-top:12px;max-width:620px}
+.lead b{color:#fff}
+.video{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#020611;border:1px solid var(--line);margin-top:22px;box-shadow:0 0 0 1px rgba(92,200,255,.18),0 24px 60px -24px var(--glow)}
+.video iframe,.video video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;background:radial-gradient(circle at 50% 40%,rgba(31,139,255,.28),transparent 60%)}
+.ph .play{width:70px;height:70px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;background:linear-gradient(180deg,#3aa2ff,#1570e8);box-shadow:0 0 0 10px rgba(31,139,255,.15),0 16px 40px -8px var(--glow)}
+.ph p{color:var(--muted);font-size:14px}
+.wide{width:min(1080px,calc(100vw - 24px));margin-left:50%;transform:translateX(-50%)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{font-size:13px;color:#cfe7ff;background:rgba(31,139,255,.10);border:1px solid rgba(92,200,255,.28);border-radius:999px;padding:6px 13px}
+.pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+.pillars div{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:rgba(255,255,255,.02)}
+.pillars b{display:block;font-size:14px}
+.pillars span{font-size:12px;color:var(--muted);line-height:1.35;display:block}
+.opts{display:grid;gap:10px;margin-top:24px}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;padding:17px 18px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:#fff;font:inherit;font-size:16px;font-weight:500;cursor:pointer;min-height:58px;transition:border-color .2s,background .2s,transform .15s}
+.opt::after{content:"→";color:var(--dim);transition:color .2s,transform .2s}
+.opt:hover{border-color:rgba(92,200,255,.5);background:rgba(31,139,255,.08)}
+.opt:hover::after{color:var(--cyan);transform:translateX(3px)}
+.opt.sel{border-color:var(--cyan);background:rgba(31,139,255,.18)}
+.opt.sel::after{content:"✓";color:var(--cyan)}
+.opt:focus-visible,.btn:focus-visible,input:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+input.t{width:100%;margin-top:24px;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:16px;padding:17px 18px;color:#fff;font:inherit;font-size:18px;outline:none}
+input.t:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(31,139,255,.25)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;border-radius:999px;padding:16px 30px;font-size:16px;cursor:pointer;border:0;font-family:inherit;color:#fff;margin-top:22px;min-height:52px;position:relative;overflow:hidden;background:linear-gradient(180deg,#3aa2ff,#1570e8);box-shadow:0 0 0 1px rgba(140,200,255,.45) inset,0 10px 30px -8px var(--glow);transition:transform .15s,opacity .2s}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:shine 3.2s ease-in-out infinite}
+@keyframes shine{0%,55%{left:-60%}100%{left:140%}}
+.btn:hover{transform:translateY(-2px)}
+.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none}
+.ghost{background:transparent;border:1px solid rgba(140,200,255,.35);box-shadow:none}
+.ghost::after{display:none}
+.err{color:#ffb4b4;font-size:14px;margin-top:12px;min-height:1.2em}
+.note{color:var(--dim);font-size:12.5px;margin-top:14px}
+.proof{margin-top:18px}
+.proof h3{font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.wins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.wins figure{margin:0}
+.wins img,.wins .wv{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border:1px solid var(--line);border-radius:12px;background:#020611}
+.slot{position:relative;aspect-ratio:9/16;border-radius:12px;border:1px dashed rgba(92,200,255,.45);background:radial-gradient(circle at 50% 35%,rgba(31,139,255,.3),transparent 65%),linear-gradient(180deg,#0b1a33,#040a16);display:grid;place-items:center}
+.slot .pl{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(180deg,#3aa2ff,#1570e8)}
+.wins figcaption{font-size:12px;color:var(--muted);margin-top:6px}
+.wins figcaption b{color:#fff}
+.ig{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.02)}
+.ig p{font-size:13px;color:var(--muted)}
+.ig p b{color:#fff;display:block;font-size:15px}
+.ig a{color:#dcebff;text-decoration:none;border:1px solid rgba(140,200,255,.35);border-radius:999px;padding:9px 16px;font-size:13px;font-weight:600;white-space:nowrap}
+.done{text-align:center;padding-top:20px}
+.check{width:84px;height:84px;border-radius:50%;margin:0 auto 20px;display:grid;place-items:center;font-size:38px;background:radial-gradient(circle at 30% 25%,#2f8fff,#0a2a66 70%);box-shadow:0 0 0 4px rgba(92,200,255,.25),0 20px 50px -10px var(--glow);animation:pop .6s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
+@media (max-width:560px){.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}.pillars span{display:none}.wide{width:calc(100vw - 16px)}.wins{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.btn{width:100%}}
+footer{position:relative;z-index:1;text-align:center;color:var(--dim);font-size:12px;padding:0 18px 26px}
+</style>
+<main id="app" aria-live="polite"></main>
 <footer>ZiNRAi University × Powerhouse · Educational content only, not financial advice. Results vary and are not guaranteed.</footer>
 
 <script>
-/* ===== settings ===== */
+{
+/* ===== which funnel this page is: "invite" (students send it) or "ads" (Instagram and ads) ===== */
+const MODE = "ads";
+
 const CONFIG = {
-  introVideo: "",     // Gil's intro video for ad visitors (YouTube, Vimeo, Google Drive or .mp4)
-  overviewVideo: "https://youtu.be/xwYiJb-4iC4",  // Mike Sotero's overview video
-  instagram: "https://www.instagram.com/powerhouse.university/",  // Powerhouse University Instagram
-  wins: [],           // student testimonials: [{video:"https://youtube.com/shorts/...", name:"Maria", caption:"Got my first payout"}] or [{img:"https://...", name:"Chris", caption:"..."}]
-  api: "",            // Google Apps Script web-app URL that saves each answer to the sheet
+  introVideo: "",                                   // Gil's intro video
+  overviewVideo: "https://youtu.be/xwYiJb-4iC4",    // Mike Sotero's overview
+  instagram: "https://www.instagram.com/powerhouse.university/",
+  wins: [],                                         // [{video:"https://youtube.com/shorts/...", name:"Maria", caption:"Got my first payout"}]
+  api: "",                                          // Google Apps Script web-app URL
   host: "Gil"
 };
 
 const $ = id => document.getElementById(id);
-const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const esc = s => String(s??"").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
-/* ===== ad tracking (utm_source, utm_campaign, fbclid...) ===== */
-const TRACK = {};
-try { const sp = new URLSearchParams(location.search); ["utm_source","utm_medium","utm_campaign","utm_content","fbclid"].forEach(k=>{ const v=sp.get(k); if(v) TRACK[k]=v.replace(/[<>]/g,"").slice(0,120); }); } catch(e){}
+/* who sent them, and ad tags */
+let REF = "", TRACK = {};
+try {
+  const sp = new URLSearchParams(location.search);
+  REF = (sp.get("ref")||"").replace(/[<>]/g,"").trim();
+  ["utm_source","utm_medium","utm_campaign","utm_content","fbclid"].forEach(k=>{ const v=sp.get(k); if(v) TRACK[k]=v.replace(/[<>]/g,"").slice(0,120); });
+} catch(e){}
+if (!REF) { const m=(location.hash||"").match(/^#ref-([^&]+)/i); if(m) REF=decodeURIComponent(m[1]); }
+const inviter = REF ? REF.replace(/[-_+]+/g," ").toLowerCase().replace(/(^|\s)\S/g,c=>c.toUpperCase()).slice(0,40) : "";
+
+const A = {};   // answers
+const name = () => A.firstName || "";
+
+/* ===== the screens, in order ===== */
+const SCREENS = [
+  {id:"intro", kind:"video", video:()=>CONFIG.introVideo, label:()=>"Intro video from "+CONFIG.host+" coming soon",
+    head:()=> MODE==="ads"
+      ? '<div class="eyebrow">Free · 2-minute fit check</div><h1 class="display">Thinking about learning the markets?</h1><p class="lead">If you\'ve wanted to learn how to trade and invest but <b>don\'t know where to start</b>, this is for you. Watch a quick hello first.</p>'
+      : (inviter?'<div class="pill"><span class="dot"></span>'+esc(inviter)+' sent you this</div>':'')+'<h1 class="display">'+(inviter?esc(inviter)+' sent you here for a reason.':'Someone sent you here for a reason.')+'</h1><p class="lead">'+(inviter?esc(inviter)+' sees':'They see')+' you as someone who wants more. Watch this short video first. It\'s about a minute.</p>',
+    extra:()=> MODE==="ads" ? '<div class="chips"><span>Live classes with real educators</span><span>Beginner friendly</span><span>A community in your corner</span></div>' : '',
+    button:"Let's go →"},
+  {id:"firstName", kind:"text", q:"First, what's your first name?", ph:"First name", auto:"given-name"},
+  {id:"location", kind:"text", q:()=>"Nice to meet you, "+esc(name())+". Where are you located?", ph:"City, State", auto:"address-level2"},
+  {id:"age", kind:"choice", q:"How old are you?", o:["Under 18","18–24","25–34","35+"]},
+  {id:"foundUs", kind:"choice", only:()=>MODE==="ads", q:"How did you find us?", o:["Instagram","An ad","TikTok or YouTube","A friend"]},
+  {id:"experience", kind:"choice", q:"Are you brand new, or have you traded before?", o:["I'm brand new","I've traded before"]},
+  {id:"stage", kind:"choice", only:()=>A.experience==="I've traded before", q:"Where are you at right now?", o:["Practicing on demo","Trading live, not profitable yet","Made withdrawals or payouts"]},
+  {id:"whyLearn", kind:"choice", only:()=>A.experience==="I'm brand new", q:"Why do you want to learn?", o:["A side income","Grow the money I already have","Something I can do full-time"]},
+  {id:"overview", kind:"video", wide:true, video:()=>CONFIG.overviewVideo, label:()=>"Overview with educator Mike Sotero coming soon",
+    head:()=>'<div class="eyebrow">The overview</div><h2 class="display">Here\'s how it works'+(name()?", "+esc(name()):"")+'.</h2>',
+    extra:()=>'<div class="pillars"><div><b>Trading systems</b><span>A structured way to read the market and manage risk.</span></div><div><b>Stocks &amp; markets</b><span>Plain terms, from the basics up.</span></div><div><b>AI tools</b><span>Save time and stay organized.</span></div><div><b>Community</b><span>Live sessions and mentors.</span></div></div>'+(MODE==="ads"?proof():""),
+    button:"Got it →"},
+  {id:"work", kind:"choice", q:"Are you working right now?", o:["Full-time","Part-time or self-employed","Not working or a student"]},
+  {id:"budget300", kind:"choice", q:"Getting started takes about $300. Could you start with that?", o:["Yes","Yes, I'd need a little time","Not right now"]},
+  {id:"weeklyTime", kind:"choice", q:"How much time could you give it each week?", o:["A little","A decent amount","As much as it takes"]},
+  {id:"decision", kind:"choice", q:()=>"Last one"+(name()?", "+esc(name()):"")+". Want a game plan call with Powerhouse?", sub:"Either answer is completely fine.", o:["Yes, I'm interested 🙌","Not right now"]},
+  {id:"phone", kind:"text", only:()=>A.decision==="Yes, I'm interested 🙌", q:"What's the best number to reach you?", ph:"Phone number", type:"tel", auto:"tel", submit:true,
+    sub:"Someone from Powerhouse will reach out shortly. We never share your info."},
+  {id:"done", kind:"done"}
+];
+
+function proof(){
+  let h = '<div class="proof"><h3>From our students</h3><div class="wins">';
+  if (CONFIG.wins.length) h += CONFIG.wins.slice(0,6).map(w=>{
+    const e = w.video ? embed(w.video) : null;
+    const m = e ? (e.k==="vid"?'<video class="wv" src="'+esc(e.src)+'" controls playsinline preload="metadata"></video>':'<iframe class="wv" src="'+esc(e.src)+'" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Student story"></iframe>') : '<img loading="lazy" alt="'+esc(w.caption||"Student win")+'" src="'+esc(w.img||"")+'">';
+    return '<figure>'+m+'<figcaption>'+(w.name?'<b>'+esc(w.name)+'</b><br>':'')+esc(w.caption||"")+'</figcaption></figure>';
+  }).join("");
+  else h += [1,2,3].map(n=>'<figure><div class="slot"><span class="pl"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span></div><figcaption><b>Student name</b><br>Their story</figcaption></figure>').join("");
+  h += '</div>'+(CONFIG.wins.length?'':'<p class="note">Placeholders: real student videos go here.</p>')+'</div>';
+  if (/^https:\/\//.test(CONFIG.instagram)) h += '<div class="ig"><p><b>@powerhouse.university</b>Students, classes and behind the scenes.</p><a href="'+esc(CONFIG.instagram)+'" target="_blank" rel="noopener">Instagram ↗</a></div>';
+  return h;
+}
 
 /* ===== videos ===== */
 function embed(url){
-  if(!url) return null;
-  let m;
+  let m; if(!url) return null;
   if((m=url.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/))) return {k:"if",src:"https://www.youtube.com/embed/"+m[1]+"?rel=0&modestbranding=1&playsinline=1"};
   if((m=url.match(/vimeo\.com\/(\d+)/))) return {k:"if",src:"https://player.vimeo.com/video/"+m[1]};
   if((m=url.match(/drive\.google\.com\/file\/d\/([\w-]+)/))) return {k:"if",src:"https://drive.google.com/file/d/"+m[1]+"/preview"};
   if(/\.(mp4|webm|mov)(\?|$)/i.test(url)) return {k:"vid",src:url};
   return null;
 }
-function mountVideo(el, url, label){
-  const e = embed(url);
-  if(!e){ el.innerHTML = '<div class="ph"><div><div class="play"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></div><p>'+esc(label)+'</p></div></div>'; return; }
-  if(e.k==="vid"){ const v=document.createElement("video"); v.src=e.src; v.controls=true; v.playsInline=true; v.preload="metadata"; el.replaceChildren(v); return; }
-  const f=document.createElement("iframe"); f.src=e.src; f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen=true; f.title=label; el.replaceChildren(f);
-}
-mountVideo($("v1"), CONFIG.introVideo, "Quick hello from "+CONFIG.host+" coming soon");
-mountVideo($("v2"), CONFIG.overviewVideo, "Overview with educator Mike Sotero coming soon");
-
-/* ===== proof ===== */
-if (!CONFIG.wins.length) {
-  $("proof").classList.remove("hidden");
-  const play = '<span class="pl"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>';
-  $("wins").innerHTML = [1,2,3].map(n=>'<figure><div class="slot">'+play+'<span class="tag">Student video '+n+'</span></div><figcaption><b style="color:#fff">Student name</b><br>One line about their journey</figcaption></figure>').join("");
-  $("proof").insertAdjacentHTML("beforeend",'<p class="sample">Placeholders: real student videos go here.</p>');
-} else {
-  $("proof").classList.remove("hidden");
-  $("wins").innerHTML = CONFIG.wins.slice(0,6).map(w=>{
-    const cap = (w.name||w.caption) ? '<figcaption>'+(w.name?'<b style="color:#fff">'+esc(w.name)+'</b><br>':'')+esc(w.caption||"")+'</figcaption>' : '';
-    const e = w.video ? embed(w.video) : null;
-    const media = e ? (e.k==="vid" ? '<video class="wv" src="'+esc(e.src)+'" controls playsinline preload="metadata"></video>' : '<iframe class="wv" src="'+esc(e.src)+'" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Student story"></iframe>')
-      : '<img loading="lazy" alt="'+esc(w.caption||"Student win")+'" src="'+esc(w.img||"")+'">';
-    return '<figure>'+media+cap+'</figure>';
-  }).join("");
-}
-if (/^https:\/\//.test(CONFIG.instagram)) { $("igBox").classList.remove("hidden"); $("igLink").href = CONFIG.instagram; }
-
-/* ===== option selection ===== */
-document.querySelectorAll(".opt").forEach(o=>{
-  o.addEventListener("change",()=>{
-    const inp=o.querySelector("input");
-    if(inp.type==="radio"){ document.querySelectorAll('input[name="'+inp.name+'"]').forEach(i=>i.closest(".opt").classList.toggle("sel",i.checked)); }
-    else o.classList.toggle("sel",inp.checked);
-    if(inp.name==="decision") setDecision(inp.value);
-    if(inp.name==="exp"){
-      const y=inp.value.startsWith("Yes");
-      $("expYes").classList.toggle("hidden",!y); $("expNo").classList.toggle("hidden",y);
-      setTimeout(()=>show(2), 350);   // the tiny first step: one tap moves them on
-    }
-  });
-});
-function val(q){
-  const box=document.querySelector('[data-q="'+q+'"]'); if(!box) return "";
-  return [...box.querySelectorAll("input:checked")].map(i=>i.value).join(", ");
+function videoHTML(url,label){
+  const e=embed(url);
+  if(!e) return '<div class="ph"><div><div class="play"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></div><p>'+esc(label)+'</p></div></div>';
+  if(e.k==="vid") return '<video src="'+esc(e.src)+'" controls playsinline preload="metadata"></video>';
+  return '<iframe src="'+esc(e.src)+'" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="'+esc(label)+'"></iframe>';
 }
 
-/* ===== steps ===== */
-let cur=1; const TOTAL=5;
-function show(n){
-  cur=n;
-  document.querySelectorAll(".step").forEach(s=>s.classList.toggle("on",+s.dataset.step===n));
-  $("bar").style.width = Math.min(100,((n-1)/TOTAL)*100+ (n>TOTAL?0:8))+"%";
-  $("stepcount").textContent = n>TOTAL ? "Done" : "Step "+n+" of "+TOTAL;
+/* ===== flow ===== */
+const val = v => typeof v==="function" ? v() : (v||"");
+const live = () => SCREENS.filter(s=>!s.only||s.only());
+let curId = SCREENS[0].id, hist = [];
+function go(id, push=true){
+  if(!live().some(s=>s.id===id)) return;
+  if(push) hist.push(curId);
+  curId=id; render();
+}
+function next(){ const list=live(); const i=list.findIndex(s=>s.id===curId); if(list[i+1]) go(list[i+1].id); }
+$("back").addEventListener("click",()=>{ const id=hist.pop(); if(id) go(id,false); });
+
+function render(){
+  const list=live(), s=list.find(x=>x.id===curId), cur=list.indexOf(s), app=$("app");
+  const steps=list.filter(x=>x.kind!=="done").length;
+  $("bar").style.width = s.kind==="done" ? "100%" : Math.max(4,cur/steps*100)+"%";
+  $("back").classList.toggle("hidden", !hist.length || s.kind==="done");
+  let h='<section class="screen">';
+  if(s.kind==="video"){
+    h+=val(s.head)+'<div class="'+(s.wide?'wide':'')+'"><div class="video">'+videoHTML(val(s.video),val(s.label))+'</div>'+val(s.extra)+'</div><button class="btn" id="go">'+s.button+'</button>';
+  } else if(s.kind==="choice"){
+    h+='<h2 class="display">'+val(s.q)+'</h2>'+(s.sub?'<p class="lead">'+s.sub+'</p>':'')+'<div class="opts">'+s.o.map((o,i)=>'<button class="opt'+(A[s.id]===o?' sel':'')+'" data-i="'+i+'">'+esc(o)+'</button>').join("")+'</div>';
+  } else if(s.kind==="text"){
+    h+='<h2 class="display">'+val(s.q)+'</h2>'+(s.sub?'<p class="lead">'+s.sub+'</p>':'')+'<input class="t" id="inp" type="'+(s.type||"text")+'" placeholder="'+esc(s.ph)+'" autocomplete="'+(s.auto||"off")+'"'+(s.type==="tel"?' inputmode="tel"':'')+' value="'+esc(A[s.id]||"")+'"><div class="err" id="err"></div><button class="btn" id="go">'+(s.submit?'Apply now →':'Next →')+'</button>';
+  } else {
+    const yes=A.decision==="Yes, I'm interested 🙌";
+    h+='<div class="done"><div class="check">✓</div><h2 class="display">'+(yes?'Application received, '+esc(name())+'!':'Thanks, '+esc(name())+'.')+'</h2><p class="lead" style="margin:12px auto 0">'+
+      (yes?'Someone from Powerhouse will be reaching out to you shortly to create a game plan and see how this can fit for you.'+(inviter?' Tell '+esc(inviter)+' thanks for sending you!':'')
+          :'We appreciate you taking a look.'+(inviter?' '+esc(inviter)+' thought of you for a reason, so if anything changes, they know where to find us.':' If anything changes, we\'re here.'))+'</p></div>';
+  }
+  app.innerHTML=h+'</section>';
   window.scrollTo({top:0,behavior:"smooth"});
-}
-function check(n){
-  const e=document.querySelector('[data-err="'+n+'"]'); if(!e) return true; e.textContent="";
-  let miss="";
-  if(n===2){ if(!$("fn").value.trim()) miss="Please add your first name."; else if(!$("city").value.trim()||!$("st").value.trim()) miss="Please add your city and state."; else if(!val("found")) miss="Let us know how you found us."; else if(!val("follow")) miss="Let us know if you've been following us."; else if(!val("age")) miss="Please pick your age range."; else if(val("exp").startsWith("Yes")&&(!val("howlong")||!val("stage"))) miss="Please tell us how long and what stage you're in."; else if(val("exp").startsWith("No")&&!val("why")) miss="Please pick why you want to learn."; }
-  if(n===4){ for(const [q,t] of [["job","your job"],["income","your income"],["living","where you live"],["bills","your bills"],["budget","the $300 start"],["time","your time"]]) if(!val(q)){ miss="Please answer the question about "+t+"."; break; } }
-  if(miss){ e.textContent=miss; return false; } return true;
-}
-document.querySelectorAll("[data-next]").forEach(b=>b.addEventListener("click",()=>{ if(check(cur)) show(cur+1); }));
-document.querySelectorAll("[data-back]").forEach(b=>b.addEventListener("click",()=>show(cur-1)));
-show(1);
 
-/* ===== decision ===== */
-let decision="";
-function setDecision(v){
-  decision=v;
-  $("yesOnly").classList.toggle("hidden", v!=="Interested");
-  $("submit").textContent = v==="Interested" ? "Apply now →" : "Submit →";
+  if(s.kind==="video") $("go").addEventListener("click",next);
+  if(s.kind==="choice") app.querySelectorAll(".opt").forEach(b=>b.addEventListener("click",()=>{
+    A[s.id]=s.o[+b.dataset.i]; app.querySelectorAll(".opt").forEach(x=>x.classList.toggle("sel",x===b));
+    setTimeout(()=>{ if(s.id==="decision" && A.decision==="Not right now") submit(); else next(); },260);
+  }));
+  if(s.kind==="text"){
+    const inp=$("inp"), btn=$("go");
+    if(matchMedia("(hover:hover)").matches) inp.focus();
+    const ok=()=>{
+      const v=inp.value.trim(); let e="";
+      if(s.type==="tel"){ if(v.replace(/\D/g,"").length<10) e="Please add a 10-digit phone number."; }
+      else if(v.length<2) e = s.id==="location" ? "Please add your city and state." : "Please add your first name.";
+      $("err").textContent=e; if(e) return;
+      A[s.id]=v.slice(0,80);
+      s.submit ? submit() : next();
+    };
+    btn.addEventListener("click",ok);
+    inp.addEventListener("keydown",e=>{ if(e.key==="Enter"){ e.preventDefault(); ok(); } });
+  }
 }
-$("yesOnly").classList.add("hidden");
 
-/* ===== submit ===== */
-$("submit").addEventListener("click", async ()=>{
-  const err=$("err"); err.textContent="";
-  const first=$("fn").value.trim(), last=$("ln").value.trim(), phone=$("ph").value.trim(), email=$("em").value.trim();
-  if(!decision){ err.textContent="Pick one: interested or not right now."; return; }
-  if(decision==="Interested" && phone.replace(/\D/g,"").length<10){ err.textContent="Please add a phone number so we can reach you."; $("ph").focus(); return; }
-  const yes=val("exp").startsWith("Yes"), no=val("exp").startsWith("No");
+/* ===== save ===== */
+let sent=false;
+async function submit(){
+  if(sent) return; sent=true;
+  const btn=$("go"); if(btn){ btn.disabled=true; btn.textContent="Sending…"; }
+  const loc=(A.location||"").split(",");
   const data={
-    funnel:"ads", submitted:new Date().toISOString(), foundUs:val("found"), following:val("follow"),
+    funnel:MODE, submitted:new Date().toISOString(), ref:REF, invitedBy:inviter, foundUs:A.foundUs||"",
     utmSource:TRACK.utm_source||"", utmMedium:TRACK.utm_medium||"", utmCampaign:TRACK.utm_campaign||"", utmContent:TRACK.utm_content||"", fbclid:TRACK.fbclid||"",
-    decision, firstName:first, lastName:last, phone: decision==="Interested"?phone:"", email: decision==="Interested"?email:"",
-    city:$("city").value.trim(), state:$("st").value.trim(), age:val("age"), experience:val("exp"),
-    howLong:yes?val("howlong"):"", stage:yes?val("stage"):"", learnedFrom:yes?val("learned"):"", whyLearn:no?val("why"):"",
-    instagram:$("ig").value.trim().replace(/^@?/,"@").replace(/^@$/,""),
-    job:val("job"), income:val("income"), living:val("living"), bills:val("bills"), budget300:val("budget"), weeklyTime:val("time"),
-    note:$("why").value.trim().slice(0,500)
+    firstName:A.firstName||"", location:A.location||"", city:(loc[0]||"").trim(), state:(loc[1]||"").trim(),
+    age:A.age||"", experience:A.experience||"", stage:A.stage||"", whyLearn:A.whyLearn||"",
+    work:A.work||"", budget300:A.budget300||"", weeklyTime:A.weeklyTime||"",
+    decision:A.decision==="Not right now"?"Not right now":"Interested", phone:A.phone||""
   };
-  const btn=$("submit"); btn.disabled=true; btn.textContent="Sending…";
-  try{
-    if(CONFIG.api){
-      await fetch(CONFIG.api,{method:"POST",mode:"no-cors",credentials:"omit",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(data)});
-    }
-    finish(data);
-  }catch(x){
-    err.textContent="Something went wrong. Please try again.";
-    btn.disabled=false; btn.textContent= decision==="Interested" ? "Apply now →" : "Submit →";
-  }
-});
-function finish(d){
-  if(d.decision==="Interested"){
-    $("doneH").textContent="Application received, "+d.firstName+"!";
-    $("doneP").textContent="Someone from Powerhouse will be reaching out to you shortly to create a game plan and see how this can fit for you.";
-  }else{
-    $("doneH").textContent="Thanks, "+d.firstName+".";
-    $("doneP").textContent="We appreciate you taking a look. If anything changes, we're here.";
-  }
-  show(6); $("bar").style.width="100%";
+  try{ if(CONFIG.api) await fetch(CONFIG.api,{method:"POST",mode:"no-cors",credentials:"omit",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(data)}); }catch(e){}
+  go("done");
 }
+
+render();
 
 /* ===== background sparks ===== */
 (function(){
@@ -480,6 +282,7 @@ function finish(d){
     requestAnimationFrame(loop);
   })();
 })();
+}
 </script>
 </body>
 </html>

@@ -4,254 +4,168 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Your 2 &amp; Free Game Plan · ZiNRAi University × Powerhouse</title>
-<meta name="claude:search" content="A students-only page that helps a student get started on 2 and Free: a short video and the simple process, a few questions about why they want it and who they know plus their referral link, then a list of up to ten people sorted by relationship. On submit it hands back a personal text for each person with blanks in parentheses to fill in and copy buttons. Dark navy and electric blue styling with glowing buttons and rising sparks. Also called a starter list, contact list builder or outreach game plan.">
+<meta name="claude:search" content="A students-only, one-question-at-a-time page for starting 2 and Free: a short video and the simple process, quick tap questions, the student's referral link, then a short list of people sorted by relationship. It hands back a ready text for each person with blanks in parentheses to fill in and copy buttons. Dark navy and electric blue with glowing buttons. Also called a starter list or outreach game plan.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#03070f;--line:rgba(120,180,255,.16);--blue:#1f8bff;--cyan:#5cc8ff;--glow:rgba(31,139,255,.55);--text:#eef5ff;--muted:#9db2cc;--dim:#6d82a0;--ok:#7fffb2;--fill:#ffd27a}
+:root{--bg:#03070f;--line:rgba(120,180,255,.16);--blue:#1f8bff;--cyan:#5cc8ff;--glow:rgba(31,139,255,.55);--text:#eef5ff;--muted:#9db2cc;--dim:#6d82a0;--ok:#7fffb2}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
-body{background:radial-gradient(ellipse 80% 60% at 80% 0%,rgba(31,139,255,.20),transparent 60%),radial-gradient(ellipse 70% 50% at 0% 100%,rgba(31,139,255,.14),transparent 60%),var(--bg);color:var(--text);font-family:Poppins,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;min-height:100vh}
+body{background:radial-gradient(ellipse 80% 60% at 80% 0%,rgba(31,139,255,.20),transparent 60%),radial-gradient(ellipse 70% 50% at 0% 100%,rgba(31,139,255,.14),transparent 60%),var(--bg);color:var(--text);font-family:Poppins,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
 #fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;mix-blend-mode:screen}
-.display{font-family:Oswald,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:1}
+.display{font-family:Oswald,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:1.02}
 .hidden{display:none!important}
+header{position:relative;z-index:2;border-bottom:1px solid var(--line);background:rgba(3,7,15,.7);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+header .in{max-width:760px;margin:0 auto;padding:13px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{font-weight:600;letter-spacing:.38em;font-size:14px}
+.logo small{display:block;letter-spacing:.2em;font-size:9px;color:var(--dim);font-weight:500;margin-top:2px}
+.brand .x{color:var(--cyan);font-weight:300;text-shadow:0 0 10px var(--glow)}
+.brand .ph2{font-family:Oswald,Impact,sans-serif;font-weight:700;letter-spacing:.18em;font-size:15px;background:linear-gradient(180deg,#fff,#9fd4ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.back{background:none;border:0;color:var(--muted);font:inherit;font-size:14px;cursor:pointer;padding:8px 4px;min-height:40px}
+.back:hover{color:#fff}
+.prog{height:3px;background:rgba(255,255,255,.06)}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));box-shadow:0 0 14px var(--glow);transition:width .5s cubic-bezier(.2,.7,.2,1)}
+@media (max-width:420px){.brand{gap:8px}.logo{letter-spacing:.28em;font-size:13px}.brand .ph2{font-size:13px;letter-spacing:.12em}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <canvas id="fx" aria-hidden="true"></canvas>
-
-<style>
-header{position:relative;z-index:2;border-bottom:1px solid var(--line);background:rgba(3,7,15,.7);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
-header .in{max-width:760px;margin:0 auto;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.logo{font-weight:600;letter-spacing:.38em;font-size:14px}
-.logo small{display:block;letter-spacing:.2em;font-size:9px;color:var(--dim);font-weight:500;margin-top:2px}
-.brand{display:flex;align-items:center;gap:12px}
-.brand .x{color:var(--cyan);font-size:16px;font-weight:300;text-shadow:0 0 10px var(--glow)}
-.brand .ph2{font-family:Oswald,Impact,sans-serif;font-weight:700;letter-spacing:.18em;font-size:15px;background:linear-gradient(180deg,#fff,#9fd4ff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.stepcount{font-size:12px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
-.prog{height:3px;background:rgba(255,255,255,.06)}
-.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));box-shadow:0 0 14px var(--glow);transition:width .6s cubic-bezier(.2,.7,.2,1)}
-@media (max-width:420px){.brand{gap:8px}.logo{letter-spacing:.28em;font-size:13px}.brand .ph2{font-size:13px;letter-spacing:.12em}.stepcount{font-size:11px}}
-</style>
 <header>
   <div class="in">
     <div class="brand"><div class="logo">ZiNRAi<small>UNIVERSITY</small></div><span class="x">×</span><span class="ph2">POWERHOUSE</span></div>
-    <div class="stepcount" id="stepcount">Step 1 of 3</div>
+    <button class="back hidden" id="back">← Back</button>
   </div>
   <div class="prog"><i id="bar"></i></div>
 </header>
 
 <style>
-main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:30px 18px 80px}
-.step{display:none}
-.step.on{display:block;animation:in .55s cubic-bezier(.2,.7,.2,1)}
-@keyframes in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-.cobrand{color:var(--cyan);font-size:11px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;margin-bottom:12px;opacity:.9}
-.eyebrow{color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin-bottom:12px}
+main{position:relative;z-index:1;flex:1;width:100%;max-width:760px;margin:0 auto;padding:30px 18px 60px}
+.screen{animation:in .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.pill{display:inline-flex;align-items:center;gap:10px;background:rgba(31,139,255,.12);border:1px solid rgba(92,200,255,.4);color:#cfe7ff;border-radius:999px;padding:7px 15px;font-size:14px;margin-bottom:18px}
+.pill .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok)}
+.eyebrow{color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin-bottom:10px}
 h1{font-size:clamp(36px,8vw,60px)}
-h2{font-size:clamp(30px,6vw,44px)}
+h2{font-size:clamp(28px,6.5vw,44px)}
 .lead{color:var(--muted);font-size:16px;margin-top:12px;max-width:620px}
 .lead b{color:#fff}
-.card{margin-top:22px;background:linear-gradient(180deg,rgba(14,32,60,.85),rgba(8,18,36,.92));border:1px solid rgba(110,180,255,.26);border-radius:22px;padding:22px;box-shadow:0 30px 80px -40px rgba(31,139,255,.55)}
-.video{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#020611;border:1px solid var(--line)}
+.video{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#020611;border:1px solid var(--line);margin-top:22px;box-shadow:0 0 0 1px rgba(92,200,255,.18),0 24px 60px -24px var(--glow)}
 .video iframe,.video video{position:absolute;inset:0;width:100%;height:100%;border:0}
 .ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;background:radial-gradient(circle at 50% 40%,rgba(31,139,255,.28),transparent 60%)}
 .ph .play{width:70px;height:70px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;background:linear-gradient(180deg,#3aa2ff,#1570e8);box-shadow:0 0 0 10px rgba(31,139,255,.15),0 16px 40px -8px var(--glow)}
 .ph p{color:var(--muted);font-size:14px}
-.process{list-style:none;display:grid;gap:10px;margin-top:18px;counter-reset:s}
-.process li{counter-increment:s;display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.02)}
-.process li::before{content:counter(s);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-family:Oswald;font-size:16px;background:rgba(31,139,255,.18);border:1px solid rgba(92,200,255,.45);color:#cfe7ff}
-.process b{display:block;font-size:15px}
-.process span{font-size:13.5px;color:var(--muted)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;border-radius:999px;padding:15px 28px;font-size:15px;cursor:pointer;border:0;font-family:inherit;color:#fff;transition:transform .15s,opacity .2s;min-height:44px}
-.btn-primary{position:relative;overflow:hidden;background:linear-gradient(180deg,#3aa2ff,#1570e8);box-shadow:0 0 0 1px rgba(140,200,255,.45) inset,0 10px 30px -8px var(--glow)}
-.btn-primary::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:shine 3.2s ease-in-out infinite}
+.wide{width:min(1080px,calc(100vw - 24px));margin-left:50%;transform:translateX(-50%)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{font-size:13px;color:#cfe7ff;background:rgba(31,139,255,.10);border:1px solid rgba(92,200,255,.28);border-radius:999px;padding:6px 13px}
+.pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+.pillars div{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:rgba(255,255,255,.02)}
+.pillars b{display:block;font-size:14px}
+.pillars span{font-size:12px;color:var(--muted);line-height:1.35;display:block}
+.opts{display:grid;gap:10px;margin-top:24px}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;padding:17px 18px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:#fff;font:inherit;font-size:16px;font-weight:500;cursor:pointer;min-height:58px;transition:border-color .2s,background .2s,transform .15s}
+.opt::after{content:"→";color:var(--dim);transition:color .2s,transform .2s}
+.opt:hover{border-color:rgba(92,200,255,.5);background:rgba(31,139,255,.08)}
+.opt:hover::after{color:var(--cyan);transform:translateX(3px)}
+.opt.sel{border-color:var(--cyan);background:rgba(31,139,255,.18)}
+.opt.sel::after{content:"✓";color:var(--cyan)}
+.opt:focus-visible,.btn:focus-visible,input:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+input.t{width:100%;margin-top:24px;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:16px;padding:17px 18px;color:#fff;font:inherit;font-size:18px;outline:none}
+input.t:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(31,139,255,.25)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;border-radius:999px;padding:16px 30px;font-size:16px;cursor:pointer;border:0;font-family:inherit;color:#fff;margin-top:22px;min-height:52px;position:relative;overflow:hidden;background:linear-gradient(180deg,#3aa2ff,#1570e8);box-shadow:0 0 0 1px rgba(140,200,255,.45) inset,0 10px 30px -8px var(--glow);transition:transform .15s,opacity .2s}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:shine 3.2s ease-in-out infinite}
 @keyframes shine{0%,55%{left:-60%}100%{left:140%}}
-.btn-primary:hover{transform:translateY(-2px)}
-.btn-primary[disabled]{opacity:.45;cursor:not-allowed;transform:none}
-.btn-ghost{background:transparent;border:1px solid rgba(140,200,255,.35);color:#dcebff}
-.btn-sm{padding:9px 16px;font-size:13px;min-height:38px}
-.back{background:none;border:0;color:var(--muted);font:inherit;font-size:14px;cursor:pointer;padding:8px 4px}
-.back:hover{color:#fff}
-.nav{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-top:24px}
-.err{color:#ffb4b4;font-size:14px;margin-top:12px;min-height:1em}
-@media (max-width:560px){.card{padding:16px;border-radius:18px}.nav .btn{flex:1}}
+.btn:hover{transform:translateY(-2px)}
+.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none}
+.ghost{background:transparent;border:1px solid rgba(140,200,255,.35);box-shadow:none}
+.ghost::after{display:none}
+.err{color:#ffb4b4;font-size:14px;margin-top:12px;min-height:1.2em}
+.note{color:var(--dim);font-size:12.5px;margin-top:14px}
+.proof{margin-top:18px}
+.proof h3{font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.wins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.wins figure{margin:0}
+.wins img,.wins .wv{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border:1px solid var(--line);border-radius:12px;background:#020611}
+.slot{position:relative;aspect-ratio:9/16;border-radius:12px;border:1px dashed rgba(92,200,255,.45);background:radial-gradient(circle at 50% 35%,rgba(31,139,255,.3),transparent 65%),linear-gradient(180deg,#0b1a33,#040a16);display:grid;place-items:center}
+.slot .pl{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(180deg,#3aa2ff,#1570e8)}
+.wins figcaption{font-size:12px;color:var(--muted);margin-top:6px}
+.wins figcaption b{color:#fff}
+.ig{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.02)}
+.ig p{font-size:13px;color:var(--muted)}
+.ig p b{color:#fff;display:block;font-size:15px}
+.ig a{color:#dcebff;text-decoration:none;border:1px solid rgba(140,200,255,.35);border-radius:999px;padding:9px 16px;font-size:13px;font-weight:600;white-space:nowrap}
+.done{text-align:center;padding-top:20px}
+.check{width:84px;height:84px;border-radius:50%;margin:0 auto 20px;display:grid;place-items:center;font-size:38px;background:radial-gradient(circle at 30% 25%,#2f8fff,#0a2a66 70%);box-shadow:0 0 0 4px rgba(92,200,255,.25),0 20px 50px -10px var(--glow);animation:pop .6s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
+@media (max-width:560px){.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}.pillars span{display:none}.wide{width:calc(100vw - 16px)}.wins{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.btn{width:100%}}
+footer{position:relative;z-index:1;text-align:center;color:var(--dim);font-size:12px;padding:0 18px 26px}
 </style>
-<main>
-  <!-- STEP 1 -->
-  <section class="step on" data-step="1">
-    <div class="cobrand">Students only · ZiNRAi University × Powerhouse</div>
-    <div class="eyebrow">Step 1 · How 2 &amp; Free works</div>
-    <h1 class="display">2 &amp; Free is simpler than you think.</h1>
-    <p class="lead">No pressure, no pitching. You share what you're learning with a few people you care about, and <b>we help you with every conversation</b>.</p>
-    <div class="card">
-      <div class="video" id="v1"></div>
-      <ol class="process">
-        <li><div><b>Make a short list</b><span>Five people to start. No pressure, just people who came to mind.</span></div></li>
-        <li><div><b>Sort them by who they are</b><span>Close friend or family, or an acquaintance. Each gets a different text.</span></div></li>
-        <li><div><b>Send a genuine text</b><span>We hand you the words. You add one personal detail so it sounds like you.</span></div></li>
-        <li><div><b>They watch the funnel</b><span>If they say yes, send them your link. It does the explaining for you.</span></div></li>
-        <li><div><b>Powerhouse follows up</b><span>Anyone who applies gets a call from us, and you're right there with them.</span></div></li>
-      </ol>
-    </div>
-    <div class="nav"><span></span><button class="btn btn-primary" data-next>Let's build my list →</button></div>
-  </section>
-
-  <!-- STEP 2 -->
-  <style>
-  .q{margin-top:22px}
-  .q:first-child{margin-top:0}
-  .q h3{font-size:17px;font-weight:600;margin-bottom:12px}
-  .q h3 small{color:var(--dim);font-weight:400;font-size:13px}
-  .opts{display:grid;gap:10px}
-  .opts.two{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .opt{position:relative;display:flex;align-items:center;gap:12px;padding:13px 15px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.02);cursor:pointer;font-size:15px;min-height:48px;transition:border-color .2s,background .2s}
-  .opt:hover{border-color:rgba(92,200,255,.45)}
-  .opt input{position:absolute;opacity:0;pointer-events:none}
-  .opt .box{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid rgba(140,200,255,.5);display:grid;place-items:center}
-  .opt.multi .box{border-radius:6px}
-  .opt.sel{border-color:var(--cyan);background:rgba(31,139,255,.14)}
-  .opt.sel .box{background:var(--blue);border-color:var(--cyan)}
-  .opt.sel .box::after{content:"✓";font-size:12px;font-weight:800;color:#fff}
-  label.f{display:block;font-size:14px;color:var(--muted);margin:16px 0 6px}
-  input.t,select.t,textarea.t{width:100%;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:12px;padding:13px 14px;color:#fff;font:inherit;font-size:16px;outline:none}
-  select.t{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,#9db2cc 50%),linear-gradient(135deg,#9db2cc 50%,transparent 50%);background-position:calc(100% - 18px) 52%,calc(100% - 13px) 52%;background-size:5px 5px;background-repeat:no-repeat;padding-right:34px}
-  select.t option{background:#0a1628}
-  input.t:focus,select.t:focus,textarea.t:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(31,139,255,.25)}
-  .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-  .hint{display:flex;gap:10px;align-items:flex-start;margin-top:8px;font-size:13px;color:#cfe7ff;background:rgba(31,139,255,.10);border:1px solid rgba(92,200,255,.28);border-radius:12px;padding:10px 12px}
-  @media (max-width:560px){.opts.two,.row{grid-template-columns:1fr}}
-  </style>
-  <section class="step" data-step="2">
-    <div class="eyebrow">Step 2 · About you</div>
-    <h2 class="display">Let's set you up.</h2>
-    <p class="lead">A few quick questions so we can help you get your first two.</p>
-    <div class="card">
-      <div class="row">
-        <div><label class="f" for="fn">First name *</label><input class="t" id="fn" autocomplete="given-name"></div>
-        <div><label class="f" for="ln">Last name *</label><input class="t" id="ln" autocomplete="family-name"></div>
-      </div>
-      <label class="f" for="ph">Phone *</label>
-      <input class="t" id="ph" type="tel" autocomplete="tel" inputmode="tel">
-
-      <div class="q" data-q="why" style="margin-top:22px">
-        <h3>Why do you want to go 2 &amp; Free? <small>(pick any)</small></h3>
-        <div class="opts two">
-          <label class="opt multi"><input type="checkbox" value="Get my membership paid for"><span class="box"></span>Get my membership paid for</label>
-          <label class="opt multi"><input type="checkbox" value="Help people I care about learn this too"><span class="box"></span>Help people I care about learn this too</label>
-          <label class="opt multi"><input type="checkbox" value="Build a side income"><span class="box"></span>Build a side income</label>
-          <label class="opt multi"><input type="checkbox" value="Grow as a leader"><span class="box"></span>Grow as a leader</label>
-        </div>
-      </div>
-
-      <div class="q" data-q="know">
-        <h3>Who do you know? <small>(pick any)</small></h3>
-        <div class="opts two">
-          <label class="opt multi"><input type="checkbox" value="Family"><span class="box"></span>Family</label>
-          <label class="opt multi"><input type="checkbox" value="Close friends"><span class="box"></span>Close friends</label>
-          <label class="opt multi"><input type="checkbox" value="Coworkers"><span class="box"></span>Coworkers</label>
-          <label class="opt multi"><input type="checkbox" value="Classmates or old school friends"><span class="box"></span>Classmates or old school friends</label>
-          <label class="opt multi"><input type="checkbox" value="Gym, church or community"><span class="box"></span>Gym, church or community</label>
-          <label class="opt multi"><input type="checkbox" value="People who follow me online"><span class="box"></span>People who follow me online</label>
-        </div>
-      </div>
-
-      <div class="q" data-q="results">
-        <h3>Have you had any results yet? <small>(a win, a payout, progress you're proud of)</small></h3>
-        <div class="opts two">
-          <label class="opt"><input type="radio" name="results" value="Yes"><span class="box"></span>Yes, I have results</label>
-          <label class="opt"><input type="radio" name="results" value="Not yet"><span class="box"></span>Not yet</label>
-        </div>
-      </div>
-
-      <label class="f" for="link">Your ZiNRAi referral link *</label>
-      <input class="t" id="link" type="url" inputmode="url" autocapitalize="off" autocorrect="off" placeholder="Paste your link here">
-      <div class="hint"><span>💡</span><span>It's right in your ZiNRAi dashboard. Copy it and paste it here so we have it on file and can help you enroll anyone you bring.</span></div>
-      <div class="err" data-err="2"></div>
-    </div>
-    <div class="nav"><button class="back" data-back>← Back</button><button class="btn btn-primary" data-next>Next →</button></div>
-  </section>
-
-  <!-- STEP 3 -->
-  <style>
-  .people{display:grid;gap:10px}
-  .person{display:grid;grid-template-columns:28px minmax(0,1.2fr) minmax(0,1fr);gap:10px;align-items:center}
-  .person .n{font-family:Oswald;color:var(--cyan);font-size:16px;text-align:center}
-  .add{margin-top:14px}
-  .key{display:grid;gap:8px;margin-bottom:18px}
-  .key div{font-size:13.5px;color:var(--muted)}
-  .key b{color:#fff}
-  @media (max-width:560px){.person{grid-template-columns:22px minmax(0,1fr)}.person select{grid-column:2}}
-  </style>
-  <section class="step" data-step="3">
-    <div class="eyebrow">Step 3 · Your list</div>
-    <h2 class="display">Who came to mind?</h2>
-    <p class="lead">Just five to start. Put their first name and who they are to you. We'll write the text for each one.</p>
-    <div class="card">
-      <div class="key" id="key"></div>
-      <div class="people" id="people"></div>
-      <button class="btn btn-ghost btn-sm add" id="add">+ Add another</button>
-      <div class="err" id="err"></div>
-    </div>
-    <div class="nav"><button class="back" data-back>← Back</button><button class="btn btn-primary" id="submit">Get my texts →</button></div>
-  </section>
-
-  <!-- RESULT -->
-  <style>
-  .msg{margin-top:14px;padding:16px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.02)}
-  .msg .top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-  .msg .who b{font-size:16px}
-  .msg .who span{font-size:12.5px;color:var(--muted);margin-left:8px}
-  .msg p{margin-top:10px;font-size:15px;line-height:1.6;color:#e6f0ff;white-space:pre-wrap}
-  .msg mark{background:rgba(255,210,122,.14);color:var(--fill);border-radius:6px;padding:1px 4px;font-weight:600}
-  .done-h{text-align:center}
-  .check{width:80px;height:80px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;font-size:38px;background:radial-gradient(circle at 30% 25%,#2f8fff,#0a2a66 70%);box-shadow:0 0 0 4px rgba(92,200,255,.25),0 20px 50px -10px var(--glow)}
-  .after{list-style:none;display:grid;gap:8px;margin-top:10px}
-  .after li{font-size:14px;color:var(--muted);padding-left:18px;position:relative}
-  .after li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--cyan)}
-  .after b{color:#fff}
-  </style>
-  <section class="step" data-step="4">
-    <div class="done-h">
-      <div class="check">✓</div>
-      <h2 class="display" id="doneH">Your game plan is ready.</h2>
-      <p class="lead" style="margin:12px auto 0">Here's a text for each person. Swap the <mark style="background:rgba(255,210,122,.14);color:#ffd27a;border-radius:6px;padding:1px 4px">(parts in yellow)</mark> for your own words, then send.</p>
-    </div>
-    <div id="msgs"></div>
-    <div class="card">
-      <h3 style="font-size:17px">When they say yes</h3>
-      <ul class="after">
-        <li><b>Send them the invite video link</b> <span id="myLink"></span></li>
-        <li><b>Let us know</b> and someone from Powerhouse follows up with anyone who applies.</li>
-        <li><b>No reply?</b> That's fine. Give it a few days, and never push.</li>
-      </ul>
-    </div>
-    <div class="nav"><button class="back" id="edit">← Edit my list</button><span></span></div>
-  </section>
-</main>
-
-<footer style="position:relative;z-index:1;text-align:center;color:#6d82a0;font-size:12px;padding:0 18px 30px">ZiNRAi University × Powerhouse · For students. Educational content only, not financial advice.</footer>
+<style>
+.process{list-style:none;display:grid;gap:8px;margin-top:16px;counter-reset:s}
+.process li{counter-increment:s;display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.02);font-size:14px;color:var(--muted)}
+.process li::before{content:counter(s);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-family:Oswald;background:rgba(31,139,255,.18);border:1px solid rgba(92,200,255,.45);color:#cfe7ff}
+.process b{color:#fff}
+.hint{margin-top:10px;font-size:13px;color:#cfe7ff;background:rgba(31,139,255,.10);border:1px solid rgba(92,200,255,.28);border-radius:12px;padding:10px 12px}
+.people{display:grid;gap:10px;margin-top:22px}
+.person{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.person input,.person select{width:100%;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:12px;padding:13px 12px;color:#fff;font:inherit;font-size:16px;outline:none;min-height:50px}
+.person select{appearance:none;-webkit-appearance:none}
+.person select option{background:#0a1628}
+.add{background:none;border:1px dashed rgba(140,200,255,.35);color:#dcebff;border-radius:12px;padding:12px;font:inherit;font-size:14px;cursor:pointer;margin-top:10px;width:100%;min-height:46px}
+.msg{margin-top:12px;padding:16px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.02);text-align:left}
+.msg .top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.msg .top span{font-size:12.5px;color:var(--muted);margin-left:8px}
+.msg p{margin-top:10px;font-size:15px;line-height:1.6}
+.msg mark{background:rgba(255,210,122,.14);color:#ffd27a;border-radius:6px;padding:1px 4px;font-weight:600}
+.copy{background:transparent;border:1px solid rgba(140,200,255,.35);color:#dcebff;border-radius:999px;padding:8px 14px;font:inherit;font-size:13px;cursor:pointer;min-height:38px}
+.after{list-style:none;display:grid;gap:8px;margin-top:18px;text-align:left;padding:16px;border:1px solid var(--line);border-radius:16px}
+.after li{font-size:14px;color:var(--muted)}
+.after b{color:#fff}
+@media (max-width:480px){.person{grid-template-columns:1fr}}
+</style>
+<main id="app" aria-live="polite"></main>
+<footer>ZiNRAi University × Powerhouse · For students. Educational content only, not financial advice.</footer>
 
 <script>
 {
 const CONFIG = {
-  video: "",           // Gil's 2 & Free video (YouTube, Vimeo, Google Drive or .mp4)
-  inviteFunnel: "",    // live invite funnel address; each student's link becomes inviteFunnel?ref=their-name
-  api: "",             // Google Apps Script web-app URL: saves the form and texts Gil from Caerus
+  video: "",          // Gil's 2 & Free video
+  inviteFunnel: "https://caerusventuresllc.github.io/powerhouse-funnels/invite/",
+  api: "",            // Google Apps Script web-app URL (saves it and texts Gil from Caerus)
   start: 5, max: 10
 };
 const $ = id => document.getElementById(id);
-const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const esc = s => String(s??"").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const A = {}; let people = [];
+const first = () => (A.fullName||"").split(" ")[0];
 
-/* texts: the same three as the Invite Texts doc */
 const TYPES = {
-  close: {label:"Close friend or family", text:"Yoo {n} how are you. I've been learning to trade the past few months, and you honestly came to mind because (one genuine compliment about them, like how hard they work or how driven they are). No pressure at all, but can I send you a quick video? I'd love your honest take."},
-  acq:   {label:"Acquaintance (coworker, classmate, someone I know a little)", text:"Yoo {n} how are you. Random question, have you ever thought about getting into the markets? I've been learning for a bit and it's been eye-opening. Totally fine if not, but can I send you a short video? Curious what you'd think."},
-  journey:{label:"Someone who's seen my journey", text:"Yoo {n} how are you. A few months ago I started learning to trade, and it's honestly changed how I look at money. I know (something they've told you they want, like more freedom or more time with family). Can I send you the video that got me started? Would love your opinion."}
+  close:  {label:"Close friend or family", text:"Yoo {n} how are you. I've been learning to trade the past few months, and you honestly came to mind because (one genuine compliment about them, like how hard they work or how driven they are). No pressure at all, but can I send you a quick video? I'd love your honest take."},
+  acq:    {label:"Acquaintance", text:"Yoo {n} how are you. Random question, have you ever thought about getting into the markets? I've been learning for a bit and it's been eye-opening. Totally fine if not, but can I send you a short video? Curious what you'd think."},
+  journey:{label:"Seen my journey", text:"Yoo {n} how are you. A few months ago I started learning to trade, and it's honestly changed how I look at money. I know (something they've told you they want, like more freedom or more time with family). Can I send you the video that got me started? Would love your opinion."}
 };
 
-/* video */
+const SCREENS = [
+  {id:"intro", kind:"intro"},
+  {id:"fullName", kind:"text", q:"What's your first and last name?", ph:"First and last name", auto:"name"},
+  {id:"phone", kind:"text", q:()=>"Thanks, "+esc(first())+". What's your phone number?", ph:"Phone number", type:"tel", auto:"tel"},
+  {id:"why", kind:"choice", q:"Why do you want to go 2 & Free?", o:["Get my membership paid for","Help people I care about","Build a side income","Grow as a leader"]},
+  {id:"know", kind:"choice", q:"Who do you know the most of?", o:["Family","Close friends","Coworkers or classmates","People online or in my community"]},
+  {id:"results", kind:"choice", q:"Have you had any results yet?", sub:"A win, a payout, or progress you're proud of.", o:["Yes","Not yet"]},
+  {id:"referralLink", kind:"text", q:"Paste your ZiNRAi referral link.", ph:"https://…", type:"url",
+    hint:"💡 It's right in your ZiNRAi dashboard. We keep it on file so we can help you enroll anyone you bring."},
+  {id:"list", kind:"list"},
+  {id:"done", kind:"done"}
+];
+
+/* ===== flow ===== */
+const val = v => typeof v==="function" ? v() : (v||"");
+let curId = SCREENS[0].id, hist = [];
+function go(id, push=true){ if(push) hist.push(curId); curId=id; render(); }
+function next(){ const i=SCREENS.findIndex(s=>s.id===curId); if(SCREENS[i+1]) go(SCREENS[i+1].id); }
+$("back").addEventListener("click",()=>{ const id=hist.pop(); if(id) go(id,false); });
+
 function embed(url){
   let m; if(!url) return null;
   if((m=url.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/))) return "https://www.youtube.com/embed/"+m[1]+"?rel=0&modestbranding=1&playsinline=1";
@@ -259,113 +173,93 @@ function embed(url){
   if((m=url.match(/drive\.google\.com\/file\/d\/([\w-]+)/))) return "https://drive.google.com/file/d/"+m[1]+"/preview";
   return null;
 }
-const src = embed(CONFIG.video);
-if (src) { const f=document.createElement("iframe"); f.src=src; f.allow="encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen=true; f.title="How 2 & Free works"; $("v1").replaceChildren(f); }
-else $("v1").innerHTML = '<div class="ph"><div><div class="play"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></div><p>Gil\'s 2 &amp; Free video coming soon</p></div></div>';
-
-/* options */
-document.querySelectorAll(".opt").forEach(o=>o.addEventListener("change",()=>{
-  const i=o.querySelector("input");
-  if(i.type==="radio") document.querySelectorAll('input[name="'+i.name+'"]').forEach(x=>x.closest(".opt").classList.toggle("sel",x.checked));
-  else o.classList.toggle("sel",i.checked);
-  if(i.name==="results") buildTypes();
-}));
-const val = q => [...document.querySelectorAll('[data-q="'+q+'"] input:checked')].map(i=>i.value).join(", ");
-const hasResults = () => val("results")==="Yes";
-
-/* steps */
-let cur=1; const TOTAL=3;
-function show(n){
-  cur=n;
-  document.querySelectorAll(".step").forEach(s=>s.classList.toggle("on",+s.dataset.step===n));
-  $("bar").style.width = n>TOTAL ? "100%" : ((n-1)/TOTAL*100+10)+"%";
-  $("stepcount").textContent = n>TOTAL ? "Done" : "Step "+n+" of "+TOTAL;
-  window.scrollTo({top:0,behavior:"smooth"});
-}
-function check(n){
-  const e=document.querySelector('[data-err="'+n+'"]'); if(!e) return true; e.textContent=""; let miss="";
-  if(n===2){
-    if(!$("fn").value.trim()||!$("ln").value.trim()) miss="Please add your first and last name.";
-    else if($("ph").value.replace(/\D/g,"").length<10) miss="Please add your phone number.";
-    else if(!val("why")) miss="Pick at least one reason you want to go 2 & Free.";
-    else if(!val("know")) miss="Pick at least one group of people you know.";
-    else if(!val("results")) miss="Let us know if you've had results yet.";
-    else if(!/^https?:\/\/\S+\.\S+/i.test($("link").value.trim())) miss="Paste your referral link from your ZiNRAi dashboard.";
-  }
-  if(miss){ e.textContent=miss; return false; } return true;
-}
-document.querySelectorAll("[data-next]").forEach(b=>b.addEventListener("click",()=>{ if(check(cur)) show(cur+1); }));
-document.querySelectorAll("[data-back]").forEach(b=>b.addEventListener("click",()=>show(cur-1)));
-$("edit").addEventListener("click",()=>show(3));
-
-/* the list */
-let rows = 0;
 function typeOptions(sel){
-  const keys = hasResults() ? ["close","acq","journey"] : ["close","acq"];
-  return '<option value="">Who are they to you?</option>'+keys.map(k=>'<option value="'+k+'"'+(k===sel?' selected':'')+'>'+esc(TYPES[k].label)+'</option>').join("");
+  const keys = A.results==="Yes" ? ["close","acq","journey"] : ["close","acq"];
+  return '<option value="">Who are they to you?</option>'+keys.map(k=>'<option value="'+k+'"'+(k===sel?' selected':'')+'>'+TYPES[k].label+'</option>').join("");
 }
-function addRow(){
-  if(rows>=CONFIG.max) return;
-  rows++;
-  const d=document.createElement("div"); d.className="person";
-  d.innerHTML='<span class="n">'+rows+'</span><input class="t pname" placeholder="First name" autocomplete="off" aria-label="Person '+rows+' first name"><select class="t ptype" aria-label="Person '+rows+' relationship">'+typeOptions("")+'</select>';
-  $("people").appendChild(d);
-  $("add").classList.toggle("hidden", rows>=CONFIG.max);
-}
-function buildTypes(){
-  document.querySelectorAll(".ptype").forEach(s=>{ let v=s.value; if(v==="journey"&&!hasResults()) v=""; s.innerHTML=typeOptions(v); });
-  $("key").innerHTML =
-    '<div><b>Close friend or family:</b> people you talk to often.</div>'+
-    '<div><b>Acquaintance:</b> coworkers, classmates, people you know a little.</div>'+
-    (hasResults() ? '<div><b>Someone who\'s seen my journey:</b> people who know you\'ve been learning and seen your progress.</div>' : '');
-}
-for(let i=0;i<CONFIG.start;i++) addRow();
-buildTypes();
-$("add").addEventListener("click", addRow);
+const slug = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 
-/* submit */
-function slug(s){ return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,""); }
-$("submit").addEventListener("click", async ()=>{
-  const err=$("err"); err.textContent="";
-  const list=[...document.querySelectorAll(".person")].map(p=>({name:p.querySelector(".pname").value.trim(), type:p.querySelector(".ptype").value})).filter(p=>p.name||p.type);
-  if(!list.length){ err.textContent="Add at least one person to get your texts."; return; }
-  const bad=list.find(p=>!p.name||!p.type);
-  if(bad){ err.textContent = bad.name ? "Pick who "+bad.name+" is to you." : "Add a first name for each person you picked."; return; }
-  const first=$("fn").value.trim(), last=$("ln").value.trim();
-  const data={
-    funnel:"student-2free", submitted:new Date().toISOString(),
-    firstName:first, lastName:last, phone:$("ph").value.trim(), referralLink:$("link").value.trim(),
-    why:val("why"), knows:val("know"), hasResults:val("results"),
-    list:list.map(p=>p.name+" ("+TYPES[p.type].label.split(" (")[0]+")").join("; "), count:list.length
-  };
-  const btn=$("submit"); btn.disabled=true; btn.textContent="Building…";
-  try{
-    if(CONFIG.api) await fetch(CONFIG.api,{method:"POST",mode:"no-cors",credentials:"omit",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(data)});
-  }catch(x){}
-  btn.disabled=false; btn.textContent="Get my texts →";
-  render(list, first, last);
-  show(4);
-});
+function render(){
+  const s=SCREENS.find(x=>x.id===curId), i=SCREENS.indexOf(s), app=$("app");
+  $("bar").style.width = s.kind==="done" ? "100%" : Math.max(4,i/(SCREENS.length-1)*100)+"%";
+  $("back").classList.toggle("hidden", !hist.length || s.kind==="done");
+  let h='<section class="screen">';
+  if(s.kind==="intro"){
+    const src=embed(CONFIG.video);
+    h+='<div class="eyebrow">Students only · 2 &amp; Free</div><h1 class="display">2 &amp; Free is simpler than you think.</h1><p class="lead">No pressure, no pitching. You share what you\'re learning with a few people, and <b>we help you with every conversation</b>.</p>'+
+      '<div class="video">'+(src?'<iframe src="'+esc(src)+'" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="How 2 & Free works"></iframe>':'<div class="ph"><div><div class="play"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></div><p>Gil\'s 2 &amp; Free video coming soon</p></div></div>')+'</div>'+
+      '<ol class="process"><li><span><b>Make a short list.</b> Five people to start, no pressure.</span></li><li><span><b>Send a genuine text.</b> We hand you the words.</span></li><li><span><b>They watch the video.</b> It does the explaining.</span></li><li><span><b>Powerhouse follows up</b> with anyone who applies.</span></li></ol>'+
+      '<button class="btn" id="go">Let\'s build my list →</button>';
+  } else if(s.kind==="choice"){
+    h+='<h2 class="display">'+val(s.q)+'</h2>'+(s.sub?'<p class="lead">'+s.sub+'</p>':'')+'<div class="opts">'+s.o.map((o,k)=>'<button class="opt'+(A[s.id]===o?' sel':'')+'" data-i="'+k+'">'+esc(o)+'</button>').join("")+'</div>';
+  } else if(s.kind==="text"){
+    h+='<h2 class="display">'+val(s.q)+'</h2><input class="t" id="inp" type="'+(s.type||"text")+'" placeholder="'+esc(s.ph)+'" autocomplete="'+(s.auto||"off")+'"'+(s.type==="tel"?' inputmode="tel"':s.type==="url"?' inputmode="url" autocapitalize="off" autocorrect="off"':'')+' value="'+esc(A[s.id]||"")+'">'+(s.hint?'<p class="hint">'+s.hint+'</p>':'')+'<div class="err" id="err"></div><button class="btn" id="go">Next →</button>';
+  } else if(s.kind==="list"){
+    if(!people.length) people=Array.from({length:CONFIG.start},()=>({name:"",type:""}));
+    h+='<h2 class="display">Who came to mind?</h2><p class="lead">Just five to start. Their first name and who they are to you. We\'ll write each text.</p><div class="people" id="people">'+
+      people.map((p,k)=>'<div class="person"><input data-k="'+k+'" class="pn" placeholder="First name" autocomplete="off" aria-label="Person '+(k+1)+' first name" value="'+esc(p.name)+'"><select data-k="'+k+'" class="pt" aria-label="Person '+(k+1)+' relationship">'+typeOptions(p.type)+'</select></div>').join("")+
+      '</div>'+(people.length<CONFIG.max?'<button class="add" id="add">+ Add another</button>':'')+'<div class="err" id="err"></div><button class="btn" id="go">Get my texts →</button>';
+  } else {
+    const list=people.filter(p=>p.name&&p.type), link=CONFIG.inviteFunnel+"?ref="+slug(A.fullName||"");
+    h+='<div class="done"><div class="check">✓</div><h2 class="display">Your game plan is ready, '+esc(first())+'.</h2><p class="lead" style="margin:12px auto 0">Swap each <mark style="background:rgba(255,210,122,.14);color:#ffd27a;border-radius:6px;padding:1px 4px">(part in yellow)</mark> for your own words, then send.</p></div>'+
+      list.map((p,k)=>'<div class="msg"><div class="top"><div><b>'+esc(p.name)+'</b><span>'+TYPES[p.type].label+'</span></div><button class="copy" data-k="'+k+'">Copy text</button></div><p>'+esc(TYPES[p.type].text.replace("{n}",p.name)).replace(/\(([^)]*)\)/g,'<mark>($1)</mark>')+'</p></div>').join("")+
+      '<ul class="after"><li><b>When they say yes,</b> send your link: <span style="color:#cfe7ff;word-break:break-all">'+esc(link)+'</span> <button class="copy" id="copyLink">Copy link</button></li><li><b>Powerhouse follows up</b> with anyone who applies.</li><li><b>No reply?</b> That\'s fine. Give it a few days, and never push.</li></ul>';
+  }
+  app.innerHTML=h+'</section>';
+  window.scrollTo({top:0,behavior:"smooth"});
 
-function render(list, first, last){
-  $("doneH").textContent = "Your game plan is ready, "+first+".";
-  $("msgs").innerHTML = list.map((p,i)=>{
-    const raw = TYPES[p.type].text.replace("{n}", p.name);
-    const shown = esc(raw).replace(/\(([^)]*)\)/g,'<mark>($1)</mark>');
-    return '<div class="msg"><div class="top"><div class="who"><b>'+esc(p.name)+'</b><span>'+esc(TYPES[p.type].label.split(" (")[0])+'</span></div><button class="btn btn-ghost btn-sm" data-copy="'+i+'">Copy text</button></div><p>'+shown+'</p></div>';
-  }).join("");
-  const texts = list.map(p=>TYPES[p.type].text.replace("{n}", p.name));
-  document.querySelectorAll("[data-copy]").forEach(b=>b.addEventListener("click", async ()=>{
-    const t=texts[+b.dataset.copy];
-    try{ await navigator.clipboard.writeText(t); b.textContent="Copied ✓"; }
-    catch(e){ const r=document.createRange(); r.selectNodeContents(b.closest(".msg").querySelector("p")); const s=getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent="Selected, copy it"; }
-    setTimeout(()=>b.textContent="Copy text",2200);
+  if(s.kind==="intro") $("go").addEventListener("click",next);
+  if(s.kind==="choice") app.querySelectorAll(".opt").forEach(b=>b.addEventListener("click",()=>{
+    A[s.id]=s.o[+b.dataset.i]; app.querySelectorAll(".opt").forEach(x=>x.classList.toggle("sel",x===b)); setTimeout(next,260);
   }));
-  const ref = slug(first+"-"+last);
-  $("myLink").textContent = CONFIG.inviteFunnel ? "(your link: "+CONFIG.inviteFunnel+"?ref="+ref+")" : "(your personal link is coming soon)";
+  if(s.kind==="text"){
+    const inp=$("inp");
+    if(matchMedia("(hover:hover)").matches) inp.focus();
+    const ok=()=>{
+      const v=inp.value.trim(); let e="";
+      if(s.id==="fullName" && v.split(/\s+/).length<2) e="Please add your first and last name.";
+      if(s.type==="tel" && v.replace(/\D/g,"").length<10) e="Please add a 10-digit phone number.";
+      if(s.type==="url" && !/^https?:\/\/\S+\.\S+/i.test(v)) e="Paste the full link from your ZiNRAi dashboard.";
+      $("err").textContent=e; if(e) return;
+      A[s.id]=v.slice(0,200); next();
+    };
+    $("go").addEventListener("click",ok);
+    inp.addEventListener("keydown",e=>{ if(e.key==="Enter"){ e.preventDefault(); ok(); } });
+  }
+  if(s.kind==="list"){
+    const sync=()=>{ app.querySelectorAll(".pn").forEach(x=>people[+x.dataset.k].name=x.value.trim().slice(0,40)); app.querySelectorAll(".pt").forEach(x=>people[+x.dataset.k].type=x.value); };
+    if($("add")) $("add").addEventListener("click",()=>{ sync(); people.push({name:"",type:""}); render(); });
+    $("go").addEventListener("click",()=>{
+      sync();
+      const used=people.filter(p=>p.name||p.type);
+      if(!used.length){ $("err").textContent="Add at least one person to get your texts."; return; }
+      const bad=used.find(p=>!p.name||!p.type);
+      if(bad){ $("err").textContent = bad.name ? "Pick who "+bad.name+" is to you." : "Add a first name for each person you picked."; return; }
+      submit(used);
+    });
+  }
+  if(s.kind==="done"){
+    const list=people.filter(p=>p.name&&p.type);
+    const copy=async(b,t)=>{ try{ await navigator.clipboard.writeText(t); b.textContent="Copied ✓"; }catch(e){ b.textContent="Press and hold to copy"; } setTimeout(()=>b.textContent=b.id==="copyLink"?"Copy link":"Copy text",2200); };
+    app.querySelectorAll(".copy[data-k]").forEach(b=>b.addEventListener("click",()=>{ const p=list[+b.dataset.k]; copy(b,TYPES[p.type].text.replace("{n}",p.name)); }));
+    $("copyLink").addEventListener("click",e=>copy(e.currentTarget,CONFIG.inviteFunnel+"?ref="+slug(A.fullName||"")));
+  }
 }
 
-/* sparks */
+let sent=false;
+async function submit(list){
+  if(!sent){
+    sent=true;
+    const [firstName,...rest]=(A.fullName||"").split(/\s+/);
+    const data={funnel:"student-2free", submitted:new Date().toISOString(), firstName, lastName:rest.join(" "), phone:A.phone||"",
+      referralLink:A.referralLink||"", why:A.why||"", knows:A.know||"", hasResults:A.results||"",
+      list:list.map(p=>p.name+" ("+TYPES[p.type].label+")").join("; "), count:list.length};
+    try{ if(CONFIG.api) await fetch(CONFIG.api,{method:"POST",mode:"no-cors",credentials:"omit",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(data)}); }catch(e){}
+  }
+  go("done");
+}
+render();
+
 (function(){
   if(matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const cv=$("fx"), ctx=cv.getContext("2d"); let W,H,P=[];
@@ -381,7 +275,6 @@ function render(list, first, last){
     requestAnimationFrame(loop);
   })();
 })();
-show(1);
 }
 </script>
 </body>
