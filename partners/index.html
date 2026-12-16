@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partner Dashboard · ZiNRAi University × Powerhouse</title>
+<meta name="claude:search" content="A partner-only back-office dashboard for a team: headline counts of leads, applications, 2 and Free students and conference tickets, then tabs for every lead from the invite and ads funnels, students working on 2 and Free, Blueprint Conference ticket sales by seller, and leaderboards for sign-ups and tickets. Dark navy and electric blue, with tables, filters, search and bar rows. Also called a CRM, lead tracker or sales leaderboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#04080f;--panel:#0a1424;--panel2:#0d1a2e;--line:rgba(120,180,255,.14);--blue:#1f8bff;--cyan:#5cc8ff;--glow:rgba(31,139,255,.5);--text:#eef5ff;--muted:#9db2cc;--dim:#6d82a0;--ok:#6ee7a8;--warn:#ffd27a;--no:#ff9a9a}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{background:radial-gradient(ellipse 70% 50% at 90% -10%,rgba(31,139,255,.16),transparent 60%),var(--bg);color:var(--text);font:15px/1.5 Poppins,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;min-height:100vh}
+.display{font-family:Oswald,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;line-height:1}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+.hidden{display:none!important}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:rgba(4,8,15,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{font-weight:600;letter-spacing:.38em;font-size:13px}
+.logo small{display:block;letter-spacing:.2em;font-size:9px;color:var(--dim);font-weight:500;margin-top:2px}
+.brand .x{color:var(--cyan);font-weight:300;text-shadow:0 0 10px var(--glow)}
+.brand .ph2{font-family:Oswald;font-weight:700;letter-spacing:.18em;font-size:14px;background:linear-gradient(180deg,#fff,#9fd4ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand .tag{font-size:11px;color:var(--cyan);border:1px solid rgba(92,200,255,.35);border-radius:999px;padding:3px 10px;margin-left:4px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+select,input[type=search]{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:9px 12px;font:inherit;font-size:14px;min-height:40px;outline:none}
+select:focus,input:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(31,139,255,.22)}
+select option{background:#0a1628}
+</style>
+<header>
+  <div class="wrap">
+    <div class="brand"><div class="logo">ZiNRAi<small>UNIVERSITY</small></div><span class="x">×</span><span class="ph2">POWERHOUSE</span><span class="tag">Partners</span></div>
+    <div class="filters">
+      <select id="range" aria-label="Time range"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="all">All time</option></select>
+      <select id="partner" aria-label="Partner"></select>
+    </div>
+  </div>
+</header>
+
+<style>
+.top{padding:26px 0 8px}
+.top h1{font-size:clamp(28px,4vw,40px)}
+.top p{color:var(--muted);margin-top:6px}
+.sample{display:inline-block;margin-top:10px;font-size:12px;color:var(--warn);border:1px solid rgba(255,210,122,.35);background:rgba(255,210,122,.08);border-radius:8px;padding:4px 10px}
+.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:18px}
+.kpi{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi span{display:block;font-size:12.5px;color:var(--muted)}
+.kpi b{display:block;font-family:Oswald;font-size:34px;line-height:1.1;margin-top:4px}
+.kpi small{font-size:12px;color:var(--dim)}
+.kpi.hero{border-color:rgba(92,200,255,.45);box-shadow:0 18px 50px -30px var(--glow)}
+.kpi.hero b{color:var(--cyan)}
+@media(max-width:1000px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi b{font-size:28px}}
+</style>
+<section class="wrap top">
+  <h1 class="display">Partner dashboard</h1>
+  <p id="sub">Every lead, student and ticket in one place, credited to whoever brought them in.</p>
+  <span class="sample" id="sampleTag">Sample data. Real entries show up once the funnels are connected.</span>
+  <div class="kpis" id="kpis"></div>
+</section>
+
+<style>
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-top:22px;overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:none;background:none;border:0;border-bottom:2px solid transparent;color:var(--muted);font:inherit;font-size:14px;font-weight:600;padding:12px 14px;cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{color:#fff;border-bottom-color:var(--cyan)}
+.tabs button .c{font-size:11px;color:var(--dim);margin-left:6px}
+.panel{display:none;padding:18px 0 60px}
+.panel.on{display:block}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+.box h3{font-size:15px;font-weight:600;margin-bottom:12px;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.box h3 small{font-size:12px;color:var(--dim);font-weight:400}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid3{display:grid;grid-template-columns:1.4fr 1fr;gap:14px}
+@media(max-width:900px){.grid2,.grid3{grid-template-columns:1fr}}
+.bars{display:grid;gap:9px}
+.bar{display:grid;grid-template-columns:120px minmax(0,1fr) 44px;gap:10px;align-items:center;font-size:13.5px}
+.bar .lbl{color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .trk{height:12px;border-radius:6px;background:rgba(255,255,255,.05);overflow:hidden;display:flex}
+.bar .trk i{display:block;height:100%}
+.bar b{text-align:right;font-weight:600}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--muted);margin-bottom:10px;flex-wrap:wrap}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.c-inv{background:var(--blue)}.c-ads{background:var(--cyan)}.c-stu{background:#8b7dff}
+.goal{margin-top:4px}
+.goal .trk{height:16px;border-radius:8px;background:rgba(255,255,255,.06);overflow:hidden}
+.goal .trk i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--cyan));box-shadow:0 0 14px var(--glow)}
+.goal p{font-size:13px;color:var(--muted);margin-top:8px}
+.goal p b{color:#fff}
+</style>
+<section class="wrap">
+  <nav class="tabs" role="tablist" id="tabs"></nav>
+
+  <!-- OVERVIEW -->
+  <div class="panel on" data-p="overview">
+    <div class="grid3">
+      <div class="box">
+        <h3>Leads by week <small>by where they came from</small></h3>
+        <div class="legend"><span><i class="c-inv"></i>Invite funnel</span><span><i class="c-ads"></i>Ads funnel</span><span><i class="c-stu"></i>2 &amp; Free students</span></div>
+        <div class="bars" id="weekly"></div>
+      </div>
+      <div class="box">
+        <h3>Blueprint Conference tickets</h3>
+        <div class="goal" id="goal"></div>
+        <h3 style="margin-top:18px">Top sellers</h3>
+        <div class="bars" id="ovTickets"></div>
+      </div>
+    </div>
+    <div class="grid2" style="margin-top:14px">
+      <div class="box"><h3>Top sign-ups by sender</h3><div class="bars" id="ovSignups"></div></div>
+      <div class="box"><h3>Newest applications</h3><div id="ovNew"></div></div>
+    </div>
+  </div>
+
+  <style>
+  .tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .tools input[type=search]{flex:1;min-width:180px}
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  th{text-align:left;font-weight:600;color:var(--muted);font-size:12px;padding:10px 10px;border-bottom:1px solid var(--line);white-space:nowrap;cursor:pointer;user-select:none}
+  th:hover{color:#fff}
+  td{padding:11px 10px;border-bottom:1px solid rgba(120,180,255,.07);vertical-align:top}
+  tr:hover td{background:rgba(31,139,255,.05)}
+  td .s{display:block;font-size:12px;color:var(--dim)}
+  .pill{display:inline-block;font-size:11.5px;font-weight:600;border-radius:999px;padding:3px 9px;white-space:nowrap}
+  .p-new{background:rgba(92,200,255,.14);color:var(--cyan)}
+  .p-contacted{background:rgba(139,125,255,.16);color:#b9b0ff}
+  .p-call{background:rgba(255,210,122,.14);color:var(--warn)}
+  .p-enrolled{background:rgba(110,231,168,.14);color:var(--ok)}
+  .p-not{background:rgba(255,154,154,.12);color:var(--no)}
+  .src{font-size:12px;color:var(--muted)}
+  .empty{padding:30px;text-align:center;color:var(--dim)}
+  a{color:var(--cyan)}
+  @media(max-width:700px){
+    table{font-size:13px}
+    .stack thead{display:none}
+    .stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}
+    .stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}
+    .stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--dim);font-size:12px}
+    .stack td:empty{display:none}
+  }
+  </style>
+  <!-- LEADS -->
+  <div class="panel" data-p="leads">
+    <div class="box">
+      <div class="tools">
+        <input type="search" id="qLeads" placeholder="Search name, city, phone…" aria-label="Search leads">
+        <select id="fSource" aria-label="Source"><option value="">All sources</option><option value="invite">Invite funnel</option><option value="ads">Ads funnel</option></select>
+        <select id="fDecision" aria-label="Decision"><option value="">All decisions</option><option>Interested</option><option>Not right now</option></select>
+        <select id="fStatus" aria-label="Status"><option value="">All statuses</option></select>
+      </div>
+      <div class="scroll"><table class="stack" id="tLeads"></table></div>
+    </div>
+  </div>
+
+  <!-- STUDENTS -->
+  <div class="panel" data-p="students">
+    <div class="box">
+      <div class="tools"><input type="search" id="qStu" placeholder="Search student…" aria-label="Search students"></div>
+      <div class="scroll"><table class="stack" id="tStu"></table></div>
+    </div>
+  </div>
+
+  <!-- TICKETS -->
+  <div class="panel" data-p="tickets">
+    <div class="grid3">
+      <div class="box"><h3>Ticket sales <small>newest first</small></h3><div class="scroll"><table class="stack" id="tTix"></table></div></div>
+      <div class="box"><h3>Tickets by seller</h3><div class="bars" id="tixSellers"></div></div>
+    </div>
+  </div>
+
+  <style>
+  .board{list-style:none;display:grid;gap:8px}
+  .board li{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.02)}
+  .board .rk{font-family:Oswald;font-size:20px;color:var(--dim);text-align:center}
+  .board li:nth-child(1){border-color:rgba(92,200,255,.5);background:rgba(31,139,255,.10)}
+  .board li:nth-child(1) .rk{color:var(--cyan)}
+  .board li:nth-child(2) .rk,.board li:nth-child(3) .rk{color:#cfe7ff}
+  .board .nm b{display:block}
+  .board .nm span{font-size:12px;color:var(--dim)}
+  .board .v{font-family:Oswald;font-size:24px}
+  </style>
+  <!-- LEADERBOARDS -->
+  <div class="panel" data-p="boards">
+    <div class="grid2">
+      <div class="box"><h3>Most sign-ups <small>applications credited to the sender</small></h3><ol class="board" id="bSignups"></ol></div>
+      <div class="box"><h3>Most Blueprint tickets</h3><ol class="board" id="bTix"></ol></div>
+    </div>
+  </div>
+</section>
+
+<script>
+{
+/* ===== settings ===== */
+const CONFIG = {
+  api: "",            // Google Apps Script URL that returns {leads, students, tickets} as JSON
+  ticketGoal: 100,    // Blueprint Conference ticket goal
+  partners: ["Gil"]   // business partners with access; add more as they join
+};
+const STATUSES = ["New","Contacted","Call booked","Enrolled","Not now"];
+
+/* ===== sample data (shapes match what the funnels send) ===== */
+const day = n => { const d=new Date(); d.setDate(d.getDate()-n); return d.toISOString(); };
+const SAMPLE = {
+  leads: [
+    {submitted:day(0),funnel:"invite",invitedBy:"Samuel",partner:"Gil",firstName:"Daniela",lastName:"Reyes",phone:"(214) 555-0142",city:"Dallas",state:"TX",age:"25–34",experience:"No, I'm brand new",budget300:"Yes, I can start with $300+",decision:"Interested",status:"New"},
+    {submitted:day(1),funnel:"ads",foundUs:"Instagram",utmCampaign:"learn-markets-dec",partner:"Gil",firstName:"Marcus",lastName:"Hill",phone:"(469) 555-0187",city:"Plano",state:"TX",age:"18–24",experience:"Yes, I have some",budget300:"Yes, I'd need a little time",decision:"Interested",status:"Contacted"},
+    {submitted:day(1),funnel:"invite",invitedBy:"Angel",partner:"Gil",firstName:"Priya",lastName:"Shah",phone:"(972) 555-0119",city:"Irving",state:"TX",age:"25–34",experience:"No, I'm brand new",budget300:"Yes, I can start with $300+",decision:"Interested",status:"Call booked"},
+    {submitted:day(2),funnel:"ads",foundUs:"An ad",utmCampaign:"learn-markets-dec",partner:"Gil",firstName:"Tyler",lastName:"Brooks",phone:"",city:"Fort Worth",state:"TX",age:"35–44",experience:"No, I'm brand new",budget300:"Not right now",decision:"Not right now",status:"Not now"},
+    {submitted:day(3),funnel:"invite",invitedBy:"Mateo",partner:"Gil",firstName:"Alexis",lastName:"Moreno",phone:"(817) 555-0164",city:"Arlington",state:"TX",age:"18–24",experience:"Yes, I have some",budget300:"Yes, I can start with $300+",decision:"Interested",status:"Enrolled"},
+    {submitted:day(5),funnel:"invite",invitedBy:"Samuel",partner:"Gil",firstName:"Jordan",lastName:"Lee",phone:"(214) 555-0133",city:"Garland",state:"TX",age:"25–34",experience:"No, I'm brand new",budget300:"Yes, I'd need a little time",decision:"Interested",status:"Contacted"},
+    {submitted:day(6),funnel:"ads",foundUs:"TikTok",utmCampaign:"learn-markets-dec",partner:"Gil",firstName:"Brianna",lastName:"Cole",phone:"(469) 555-0171",city:"Frisco",state:"TX",age:"25–34",experience:"Yes, I have some",budget300:"Yes, I can start with $300+",decision:"Interested",status:"Enrolled"},
+    {submitted:day(9),funnel:"invite",invitedBy:"Jojo",partner:"Gil",firstName:"Kevin",lastName:"Tran",phone:"(972) 555-0158",city:"Richardson",state:"TX",age:"35–44",experience:"No, I'm brand new",budget300:"Yes, I can start with $300+",decision:"Interested",status:"Call booked"},
+    {submitted:day(12),funnel:"invite",invitedBy:"Angel",partner:"Gil",firstName:"Sofia",lastName:"Garza",phone:"",city:"Mesquite",state:"TX",age:"18–24",experience:"No, I'm brand new",budget300:"Not right now",decision:"Not right now",status:"Not now"},
+    {submitted:day(15),funnel:"ads",foundUs:"Instagram",utmCampaign:"learn-markets-dec",partner:"Gil",firstName:"Andre",lastName:"Wallace",phone:"(214) 555-0126",city:"Dallas",state:"TX",age:"25–34",experience:"Yes, I have some",budget300:"Yes, I can start with $300+",decision:"Interested",status:"Enrolled"},
+    {submitted:day(19),funnel:"invite",invitedBy:"Samuel",partner:"Gil",firstName:"Nadia",lastName:"Flores",phone:"(469) 555-0149",city:"Carrollton",state:"TX",age:"25–34",experience:"No, I'm brand new",budget300:"Yes, I'd need a little time",decision:"Interested",status:"Contacted"},
+    {submitted:day(24),funnel:"invite",invitedBy:"Mateo",partner:"Gil",firstName:"Chris",lastName:"Ortiz",phone:"(817) 555-0110",city:"Grand Prairie",state:"TX",age:"18–24",experience:"Yes, I have some",budget300:"Yes, I can start with $300+",decision:"Interested",status:"Enrolled"}
+  ],
+  students: [
+    {submitted:day(0),partner:"Gil",firstName:"Samuel",lastName:"T.",phone:"(214) 555-0101",hasResults:"Yes",count:7,why:"Get my membership paid for, Help people I care about learn this too",referralLink:"https://example.com/ref/samuel",status:"List sent"},
+    {submitted:day(2),partner:"Gil",firstName:"Angel",lastName:"R.",phone:"(469) 555-0102",hasResults:"Not yet",count:5,why:"Build a side income",referralLink:"https://example.com/ref/angel",status:"Texts going out"},
+    {submitted:day(4),partner:"Gil",firstName:"Mateo",lastName:"G.",phone:"(972) 555-0103",hasResults:"Yes",count:10,why:"Grow as a leader, Get my membership paid for",referralLink:"https://example.com/ref/mateo",status:"1 of 2"},
+    {submitted:day(8),partner:"Gil",firstName:"Jojo",lastName:"M.",phone:"(817) 555-0104",hasResults:"Not yet",count:5,why:"Help people I care about learn this too",referralLink:"https://example.com/ref/jojo",status:"2 & Free ✓"}
+  ],
+  tickets: [
+    {date:day(0),buyer:"Daniela Reyes",seller:"Samuel",qty:1,type:"General"},
+    {date:day(1),buyer:"Kevin Tran",seller:"Jojo",qty:2,type:"General"},
+    {date:day(2),buyer:"Priya Shah",seller:"Angel",qty:1,type:"VIP"},
+    {date:day(4),buyer:"Andre Wallace",seller:"Gil",qty:1,type:"VIP"},
+    {date:day(6),buyer:"Chris Ortiz",seller:"Mateo",qty:3,type:"General"},
+    {date:day(9),buyer:"Nadia Flores",seller:"Samuel",qty:2,type:"General"},
+    {date:day(13),buyer:"Brianna Cole",seller:"Gil",qty:1,type:"General"},
+    {date:day(20),buyer:"Alexis Moreno",seller:"Mateo",qty:1,type:"General"}
+  ]
+};
+let DATA = SAMPLE;
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s??"").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = iso => new Date(iso).toLocaleDateString(undefined,{month:"short",day:"numeric"});
+const who = l => l.funnel==="ads" ? (l.foundUs||"Ad") : (l.invitedBy||"—");
+const statusCls = s => ({"New":"p-new","Contacted":"p-contacted","Call booked":"p-call","Enrolled":"p-enrolled","Not now":"p-not"})[s]||"p-new";
+
+/* ===== filters ===== */
+$("partner").innerHTML = '<option value="">All partners</option>'+CONFIG.partners.map(p=>'<option>'+esc(p)+'</option>').join("");
+$("fStatus").innerHTML += STATUSES.map(s=>'<option>'+s+'</option>').join("");
+function inRange(iso){ const r=$("range").value; if(r==="all") return true; return (Date.now()-new Date(iso))/864e5 <= +r; }
+function scoped(list, dateKey){ const p=$("partner").value; return list.filter(x=>inRange(x[dateKey]) && (!p || x.partner===p || x.seller===p)); }
+const count = (arr, key, w=()=>1) => { const m={}; arr.forEach(x=>{ const k=key(x); if(k) m[k]=(m[k]||0)+w(x); }); return Object.entries(m).sort((a,b)=>b[1]-a[1]); };
+
+/* ===== tabs ===== */
+const TABS=[["overview","Overview"],["leads","Leads"],["students","2 & Free students"],["tickets","Blueprint tickets"],["boards","Leaderboards"]];
+function tabs(c){
+  $("tabs").innerHTML = TABS.map(([k,t])=>'<button role="tab" data-t="'+k+'" aria-selected="'+(k===cur)+'">'+t+(c[k]!=null?'<span class="c">'+c[k]+'</span>':'')+'</button>').join("");
+  $("tabs").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{ cur=b.dataset.t; location.hash=cur; render(); }));
+  document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("on",p.dataset.p===cur));
+}
+let cur = TABS.some(t=>t[0]===location.hash.slice(1)) ? location.hash.slice(1) : "overview";
+addEventListener("hashchange",()=>{ const h=location.hash.slice(1); if(TABS.some(t=>t[0]===h)&&h!==cur){cur=h;render();} });
+
+/* ===== render ===== */
+function bars(el, rows, max){
+  max = max || Math.max(1,...rows.map(r=>r[1]));
+  el.innerHTML = rows.length ? rows.map(([k,v])=>'<div class="bar"><span class="lbl">'+esc(k)+'</span><span class="trk"><i class="c-inv" style="width:'+(v/max*100)+'%"></i></span><b>'+v+'</b></div>').join("") : '<div class="empty">Nothing yet</div>';
+}
+function board(el, rows, unit){
+  el.innerHTML = rows.length ? rows.slice(0,10).map(([k,v],i)=>'<li><span class="rk">'+(i+1)+'</span><span class="nm"><b>'+esc(k)+'</b><span>'+v+' '+unit+(v===1?'':'s')+'</span></span><span class="v">'+v+'</span></li>').join("") : '<li class="empty">Nothing yet</li>';
+}
+let sortL={k:"submitted",d:-1};
+function render(){
+  const L=scoped(DATA.leads,"submitted"), S=scoped(DATA.students,"submitted"), T=scoped(DATA.tickets,"date");
+  const interested=L.filter(l=>l.decision==="Interested"), enrolled=L.filter(l=>l.status==="Enrolled");
+  const tix=T.reduce((a,t)=>a+(+t.qty||1),0), allTix=DATA.tickets.reduce((a,t)=>a+(+t.qty||1),0);
+  $("kpis").innerHTML=[
+    ["Total leads",L.length,"invite + ads",true],
+    ["Applied (interested)",interested.length,L.length?Math.round(interested.length/L.length*100)+"% of leads":"—"],
+    ["Enrolled",enrolled.length,interested.length?Math.round(enrolled.length/interested.length*100)+"% of applied":"—"],
+    ["From invites",L.filter(l=>l.funnel==="invite").length,"sent by students"],
+    ["From ads",L.filter(l=>l.funnel==="ads").length,"Instagram, ads, TikTok"],
+    ["Blueprint tickets",tix,"in this range"]
+  ].map(([t,v,s,h])=>'<div class="kpi'+(h?' hero':'')+'"><span>'+t+'</span><b>'+v+'</b><small>'+s+'</small></div>').join("");
+  tabs({leads:L.length,students:S.length,tickets:tix});
+
+  /* overview: weekly stacked bars */
+  const weeks=[]; for(let i=5;i>=0;i--){ const end=new Date(); end.setHours(23,59,59,999); end.setDate(end.getDate()-i*7); const start=new Date(end); start.setDate(end.getDate()-6); start.setHours(0,0,0,0); weeks.push({start,end}); }
+  const p=$("partner").value;
+  const wk=weeks.map(w=>{ const inW=x=>{const d=new Date(x);return d>=w.start&&d<=w.end;}; const ll=DATA.leads.filter(l=>inW(l.submitted)&&(!p||l.partner===p)); return {lbl:"Wk of "+fmt(w.start.toISOString()),inv:ll.filter(l=>l.funnel==="invite").length,ads:ll.filter(l=>l.funnel==="ads").length,stu:DATA.students.filter(s=>inW(s.submitted)&&(!p||s.partner===p)).length}; });
+  const wmax=Math.max(1,...wk.map(w=>w.inv+w.ads+w.stu));
+  $("weekly").innerHTML=wk.map(w=>'<div class="bar"><span class="lbl">'+w.lbl+'</span><span class="trk"><i class="c-inv" style="width:'+(w.inv/wmax*100)+'%"></i><i class="c-ads" style="width:'+(w.ads/wmax*100)+'%"></i><i class="c-stu" style="width:'+(w.stu/wmax*100)+'%"></i></span><b>'+(w.inv+w.ads+w.stu)+'</b></div>').join("");
+  $("goal").innerHTML='<div class="trk"><i style="width:'+Math.min(100,allTix/CONFIG.ticketGoal*100)+'%"></i></div><p><b>'+allTix+'</b> of '+CONFIG.ticketGoal+' tickets sold all time</p>';
+  const bySeller=count(T,t=>t.seller,t=>+t.qty||1), bySender=count(interested,l=>l.funnel==="invite"?l.invitedBy:null);
+  bars($("ovTickets"),bySeller.slice(0,5)); bars($("ovSignups"),bySender.slice(0,5));
+  $("ovNew").innerHTML = interested.slice().sort((a,b)=>new Date(b.submitted)-new Date(a.submitted)).slice(0,5).map(l=>'<div class="bar" style="grid-template-columns:minmax(0,1fr) auto"><span><b>'+esc(l.firstName+" "+l.lastName)+'</b> <span class="src">· '+esc(l.funnel==="ads"?"Ads · "+who(l):"Invited by "+who(l))+'</span></span><span class="pill '+statusCls(l.status)+'">'+esc(l.status)+'</span></div>').join("") || '<div class="empty">Nothing yet</div>';
+
+  /* leads table */
+  const q=$("qLeads").value.toLowerCase(), fs=$("fSource").value, fd=$("fDecision").value, fst=$("fStatus").value;
+  let rows=L.filter(l=>(!fs||l.funnel===fs)&&(!fd||l.decision===fd)&&(!fst||l.status===fst)&&(!q||[l.firstName,l.lastName,l.city,l.phone,who(l)].join(" ").toLowerCase().includes(q)));
+  rows.sort((a,b)=>{ const x=a[sortL.k]??"", y=b[sortL.k]??""; return (x>y?1:x<y?-1:0)*sortL.d; });
+  const cols=[["submitted","Date"],["firstName","Name"],["funnel","Source"],["decision","Decision"],["budget300","$300 start"],["status","Status"]];
+  $("tLeads").innerHTML='<thead><tr>'+cols.map(([k,t])=>'<th data-k="'+k+'">'+t+(sortL.k===k?(sortL.d>0?' ↑':' ↓'):'')+'</th>').join("")+'</tr></thead><tbody>'+
+    (rows.map(l=>'<tr><td>'+fmt(l.submitted)+'</td><td><b>'+esc(l.firstName+" "+l.lastName)+'</b><span class="s">'+esc(l.phone||"no phone")+' · '+esc(l.city)+', '+esc(l.state)+'</span></td><td>'+(l.funnel==="ads"?'Ads':'Invite')+'<span class="s">'+esc(l.funnel==="ads"?who(l)+(l.utmCampaign?" · "+l.utmCampaign:""):"by "+who(l))+'</span></td><td>'+esc(l.decision)+'<span class="s">'+esc(l.experience)+'</span></td><td>'+esc(l.budget300)+'</td><td><span class="pill '+statusCls(l.status)+'">'+esc(l.status)+'</span></td></tr>').join("")||'<tr><td colspan="6" class="empty">No leads match</td></tr>')+'</tbody>';
+  $("tLeads").querySelectorAll("th").forEach(th=>th.addEventListener("click",()=>{ const k=th.dataset.k; sortL = sortL.k===k?{k,d:-sortL.d}:{k,d:1}; render(); }));
+
+  /* students */
+  const qs=$("qStu").value.toLowerCase();
+  const sr=S.filter(s=>!qs||(s.firstName+" "+s.lastName).toLowerCase().includes(qs)).sort((a,b)=>new Date(b.submitted)-new Date(a.submitted));
+  $("tStu").innerHTML='<thead><tr><th>Date</th><th>Student</th><th>Results</th><th>Names listed</th><th>Why 2 &amp; Free</th><th>Referral link</th><th>Progress</th></tr></thead><tbody>'+
+    (sr.map(s=>'<tr><td>'+fmt(s.submitted)+'</td><td><b>'+esc(s.firstName+" "+s.lastName)+'</b><span class="s">'+esc(s.phone)+'</span></td><td>'+esc(s.hasResults)+'</td><td>'+esc(s.count)+'</td><td>'+esc(s.why)+'</td><td>'+(/^https?:\/\//.test(s.referralLink)?'<a href="'+esc(s.referralLink)+'" target="_blank" rel="noopener">Open ↗</a>':'—')+'</td><td><span class="pill '+(s.status==="2 & Free ✓"?"p-enrolled":"p-call")+'">'+esc(s.status)+'</span></td></tr>').join("")||'<tr><td colspan="7" class="empty">No students yet</td></tr>')+'</tbody>';
+
+  /* tickets */
+  $("tTix").innerHTML='<thead><tr><th>Date</th><th>Buyer</th><th>Sold by</th><th>Qty</th><th>Type</th></tr></thead><tbody>'+
+    (T.slice().sort((a,b)=>new Date(b.date)-new Date(a.date)).map(t=>'<tr><td>'+fmt(t.date)+'</td><td>'+esc(t.buyer)+'</td><td><b>'+esc(t.seller)+'</b></td><td>'+esc(t.qty)+'</td><td>'+esc(t.type)+'</td></tr>').join("")||'<tr><td colspan="5" class="empty">No tickets yet</td></tr>')+'</tbody>';
+  bars($("tixSellers"),bySeller);
+
+  /* leaderboards */
+  board($("bSignups"),bySender,"sign-up"); board($("bTix"),bySeller,"ticket");
+
+  /* stacked-table labels */
+  document.querySelectorAll(".stack").forEach(t=>{ const h=[...t.querySelectorAll("thead th")].map(th=>th.textContent.replace(/ [↑↓]$/,"")); t.querySelectorAll("tbody tr").forEach(r=>[...r.children].forEach((c,i)=>{ if(h[i]) c.dataset.l=h[i]; })); });
+}
+["range","partner","fSource","fDecision","fStatus"].forEach(id=>$(id).addEventListener("change",render));
+["qLeads","qStu"].forEach(id=>$(id).addEventListener("input",render));
+
+/* ===== live data, once the backend exists ===== */
+async function load(){
+  if(!CONFIG.api){ render(); return; }
+  try{ const r=await fetch(CONFIG.api); const j=await r.json(); DATA={leads:j.leads||[],students:j.students||[],tickets:j.tickets||[]}; $("sampleTag").classList.add("hidden"); }
+  catch(e){ $("sampleTag").textContent="Couldn't reach the live data, showing sample data."; }
+  render();
+}
+load();
+}
+</script>
+</body>
+</html>
