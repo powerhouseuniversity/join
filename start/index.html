@@ -153,7 +153,7 @@ const SCREENS = [
   {id:"whyLearn", kind:"choice", only:()=>A.experience==="I'm brand new", q:"Why do you want to learn?", o:["A side income","Grow the money I already have","Something I can do full-time"]},
   {id:"overview", kind:"video", wide:true, video:()=>CONFIG.overviewVideo, label:()=>"Overview with educator Mike Sotero coming soon",
     head:()=>'<div class="eyebrow">The overview</div><h2 class="display">Here\'s how it works'+(name()?", "+esc(name()):"")+'.</h2>',
-    extra:()=>'<div class="pillars"><div><b>Trading systems</b><span>A structured way to read the market and manage risk.</span></div><div><b>Stocks &amp; markets</b><span>Plain terms, from the basics up.</span></div><div><b>AI tools</b><span>Save time and stay organized.</span></div><div><b>Community</b><span>Live sessions and mentors.</span></div></div>'+(MODE==="ads"?proof():""),
+    extra:()=>'<div class="pillars"><div><b>Trading systems</b><span>A structured way to read the market and manage risk.</span></div><div><b>Stocks &amp; markets</b><span>Plain terms, from the basics up.</span></div><div><b>AI tools</b><span>Save time and stay organized.</span></div><div><b>Community</b><span>Live sessions and mentors.</span></div></div>'+proof(),
     button:"Got it →"},
   {id:"work", kind:"choice", q:"Are you working right now?", o:["Full-time","Part-time or self-employed","Not working or a student"]},
   {id:"budget300", kind:"choice", q:"Getting started takes about $300. Could you start with that?", o:["Yes","Yes, I'd need a little time","Not right now"]},
