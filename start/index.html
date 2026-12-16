@@ -158,7 +158,7 @@ const SCREENS = [
   {id:"income", kind:"choice", q:"What's your current source of income?", o:["Full-time job","Self-employed / work for myself","Own a business / have capital to invest","In school or no income right now"]},
   {id:"budget300", kind:"choice", q:"Getting started takes about $300. Could you start with that?", o:["Yes","Yes, I'd need a little time","Not right now"]},
   {id:"weeklyTime", kind:"choice", q:"How many hours a week could you give it?", o:["1–3 hours","4–7 hours","8–15 hours","15+ hours, I'm all in"]},
-  {id:"decision", kind:"choice", q:()=>"Last one"+(name()?", "+esc(name()):"")+". Want a game plan call with Powerhouse?", sub:"Either answer is completely fine.", o:["Yes, I'm interested 🙌","Not right now"]},
+  {id:"decision", kind:"choice", q:()=>"Want a game plan call with Powerhouse"+(name()?", "+esc(name()):"")+"?", sub:"Either answer is completely fine.", o:["Yes, I'm interested 🙌","Not right now"]},
   {id:"phone", kind:"text", only:()=>A.decision==="Yes, I'm interested 🙌", q:"What's the best number to reach you?", ph:"Phone number", type:"tel", auto:"tel",
     sub:"Someone from Powerhouse will reach out shortly. We never share your info."},
   {id:"location", kind:"text", only:()=>A.decision==="Yes, I'm interested 🙌", q:"Last thing. Where are you located?", sub:"So we can reach you at a good time.", ph:"City, State", auto:"address-level2", submit:true},
