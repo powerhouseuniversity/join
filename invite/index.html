@@ -145,13 +145,12 @@ const SCREENS = [
     extra:()=> MODE==="ads" ? '<div class="chips"><span>Live classes with real educators</span><span>Beginner friendly</span><span>A community in your corner</span></div>' : '',
     button:"Let's go →"},
   {id:"firstName", kind:"text", q:"First, what's your first name?", ph:"First name", auto:"given-name"},
-  {id:"location", kind:"text", q:()=>"Nice to meet you, "+esc(name())+". Where are you located?", ph:"City, State", auto:"address-level2"},
-  {id:"age", kind:"choice", q:"How old are you?", o:["Under 18","18–24","25–34","35+"]},
+  {id:"age", kind:"choice", q:()=>"Nice to meet you, "+esc(name())+". How old are you?", o:["Under 18","18–24","25–34","35+"]},
   {id:"foundUs", kind:"choice", only:()=>MODE==="ads", q:"How did you find us?", o:["Instagram","An ad","TikTok or YouTube","A friend"]},
   {id:"experience", kind:"choice", q:"Have you ever traded, invested, or learned an online skill?", o:["Yes, I've traded or invested","Yes, an online skill (e-com, content, etc.)","No, this would be my first"]},
   {id:"stage", kind:"choice", only:()=>A.experience==="Yes, I've traded or invested", q:"Where are you at right now?", o:["Practicing on demo","Trading live, not profitable yet","Made withdrawals or payouts"]},
   {id:"skillStage", kind:"choice", only:()=>(A.experience||"").startsWith("Yes, an online skill"), q:"How far have you gotten with it?", o:["Just getting started","Made some money, not consistent yet","It's a steady income for me","I stopped, it didn't work out"]},
-  {id:"whyLearn", kind:"choice", only:()=>!!A.experience && A.experience!=="Yes, I've traded or invested", q:"Why do you want to learn?", o:["A side income","Grow the money I already have","Something I can do full-time"]},
+  {id:"whyLearn", kind:"choice", only:()=>A.experience==="No, this would be my first", q:"Why do you want to learn?", o:["A side income","Grow the money I already have","Something I can do full-time"]},
   {id:"overview", kind:"video", wide:true, video:()=>CONFIG.overviewVideo, label:()=>"Overview with educator Mike Sotero coming soon",
     head:()=>{ const o=OVERVIEW(); return '<div class="eyebrow">The overview</div><h2 class="display">'+o.h+(name()?", "+esc(name()):"")+'.</h2><p class="lead">'+o.lead+'</p>'; },
     extra:()=>'<div class="pillars">'+OVERVIEW().cards.map(c=>'<div><b>'+c[0]+'</b><span>'+c[1]+'</span></div>').join("")+'</div>'+proof(),
@@ -160,8 +159,9 @@ const SCREENS = [
   {id:"budget300", kind:"choice", q:"Getting started takes about $300. Could you start with that?", o:["Yes","Yes, I'd need a little time","Not right now"]},
   {id:"weeklyTime", kind:"choice", q:"How many hours a week could you give it?", o:["1–3 hours","4–7 hours","8–15 hours","15+ hours, I'm all in"]},
   {id:"decision", kind:"choice", q:()=>"Last one"+(name()?", "+esc(name()):"")+". Want a game plan call with Powerhouse?", sub:"Either answer is completely fine.", o:["Yes, I'm interested 🙌","Not right now"]},
-  {id:"phone", kind:"text", only:()=>A.decision==="Yes, I'm interested 🙌", q:"What's the best number to reach you?", ph:"Phone number", type:"tel", auto:"tel", submit:true,
+  {id:"phone", kind:"text", only:()=>A.decision==="Yes, I'm interested 🙌", q:"What's the best number to reach you?", ph:"Phone number", type:"tel", auto:"tel",
     sub:"Someone from Powerhouse will reach out shortly. We never share your info."},
+  {id:"location", kind:"text", only:()=>A.decision==="Yes, I'm interested 🙌", q:"Last thing. Where are you located?", sub:"So we can reach you at a good time.", ph:"City, State", auto:"address-level2", submit:true},
   {id:"done", kind:"done"}
 ];
 
