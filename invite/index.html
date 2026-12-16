@@ -153,8 +153,8 @@ const SCREENS = [
   {id:"skillStage", kind:"choice", only:()=>(A.experience||"").startsWith("Yes, an online skill"), q:"How far have you gotten with it?", o:["Just getting started","Made some money, not consistent yet","It's a steady income for me","I stopped, it didn't work out"]},
   {id:"whyLearn", kind:"choice", only:()=>!!A.experience && A.experience!=="Yes, I've traded or invested", q:"Why do you want to learn?", o:["A side income","Grow the money I already have","Something I can do full-time"]},
   {id:"overview", kind:"video", wide:true, video:()=>CONFIG.overviewVideo, label:()=>"Overview with educator Mike Sotero coming soon",
-    head:()=>'<div class="eyebrow">The overview</div><h2 class="display">Here\'s how it works'+(name()?", "+esc(name()):"")+'.</h2>',
-    extra:()=>'<div class="pillars"><div><b>Trading systems</b><span>A structured way to read the market and manage risk.</span></div><div><b>Stocks &amp; markets</b><span>Plain terms, from the basics up.</span></div><div><b>AI tools</b><span>Save time and stay organized.</span></div><div><b>Community</b><span>Live sessions and mentors.</span></div></div>'+proof(),
+    head:()=>{ const o=OVERVIEW(); return '<div class="eyebrow">The overview</div><h2 class="display">'+o.h+(name()?", "+esc(name()):"")+'.</h2><p class="lead">'+o.lead+'</p>'; },
+    extra:()=>'<div class="pillars">'+OVERVIEW().cards.map(c=>'<div><b>'+c[0]+'</b><span>'+c[1]+'</span></div>').join("")+'</div>'+proof(),
     button:"Got it →"},
   {id:"income", kind:"choice", q:"What's your current source of income?", o:["Full-time job","Self-employed / work for myself","Own a business / have capital to invest","In school or no income right now"]},
   {id:"budget300", kind:"choice", q:"Getting started takes about $300. Could you start with that?", o:["Yes","Yes, I'd need a little time","Not right now"]},
@@ -165,6 +165,28 @@ const SCREENS = [
   {id:"done", kind:"done"}
 ];
 
+
+/* overview text changes with their experience */
+function OVERVIEW(){
+  const e=A.experience||"";
+  if(e.startsWith("Yes, I've traded")){
+    const lead={ "Practicing on demo":"You've been practicing. Here's how we help you go live with a real plan.",
+                 "Trading live, not profitable yet":"You're already in the game. Here's how we help you get consistent.",
+                 "Made withdrawals or payouts":"You've already been paid. Here's how we help you scale it." }[A.stage]||"Here's how we help traders level up.";
+    return {h:"Here's how we take you further", lead,
+      cards:[["Proven systems","Rules-based entries and real risk management."],["Live sessions","Trade alongside educators in real time."],["Funding prep","Structure to pass prop firms and stay funded."],["Accountability","A team that keeps you consistent."]]};
+  }
+  if(e.startsWith("Yes, an online skill")){
+    const lead={ "Just getting started":"You already know how to learn online. This is a skill that pays off for life.",
+                 "Made some money, not consistent yet":"You've made money online. Now learn to make that money grow.",
+                 "It's a steady income for me":"You've built an income. Here's how to put it to work.",
+                 "I stopped, it didn't work out":"This time you'd have a structure, live mentors and a team behind you." }[A.skillStage]||"You've learned online before. This builds on that.";
+    return {h:"Here's how this builds on what you know", lead,
+      cards:[["Grow your income","Learn to invest and trade what you earn."],["A structured path","Step by step, no guessing."],["Live mentors","Real educators, live every week."],["A community","People building alongside you."]]};
+  }
+  return {h:"Here's how it works", lead:"No experience needed. We start from the basics and build with you.",
+    cards:[["Trading systems","A structured way to read the market and manage risk."],["Stocks &amp; markets","Plain terms, from the basics up."],["AI tools","Save time and stay organized."],["Community","Live sessions and mentors."]]};
+}
 function proof(){
   let h = '<div class="proof"><h3>From our students</h3><div class="wins">';
   if (CONFIG.wins.length) h += CONFIG.wins.slice(0,6).map(w=>{
