@@ -155,7 +155,7 @@ const SCREENS = [
     head:()=>'<div class="eyebrow">The overview</div><h2 class="display">Here\'s how it works'+(name()?", "+esc(name()):"")+'.</h2>',
     extra:()=>'<div class="pillars"><div><b>Trading systems</b><span>A structured way to read the market and manage risk.</span></div><div><b>Stocks &amp; markets</b><span>Plain terms, from the basics up.</span></div><div><b>AI tools</b><span>Save time and stay organized.</span></div><div><b>Community</b><span>Live sessions and mentors.</span></div></div>'+proof(),
     button:"Got it →"},
-  {id:"work", kind:"choice", q:"Are you working right now?", o:["Full-time","Part-time or self-employed","Not working or a student"]},
+  {id:"income", kind:"choice", q:"What's your current source of income?", o:["Full-time job","Self-employed / work for myself","Own a business / have capital to invest","In school or no income right now"]},
   {id:"budget300", kind:"choice", q:"Getting started takes about $300. Could you start with that?", o:["Yes","Yes, I'd need a little time","Not right now"]},
   {id:"weeklyTime", kind:"choice", q:"How much time could you give it each week?", o:["A little","A decent amount","As much as it takes"]},
   {id:"decision", kind:"choice", q:()=>"Last one"+(name()?", "+esc(name()):"")+". Want a game plan call with Powerhouse?", sub:"Either answer is completely fine.", o:["Yes, I'm interested 🙌","Not right now"]},
@@ -258,7 +258,7 @@ async function submit(){
     utmSource:TRACK.utm_source||"", utmMedium:TRACK.utm_medium||"", utmCampaign:TRACK.utm_campaign||"", utmContent:TRACK.utm_content||"", fbclid:TRACK.fbclid||"",
     firstName:A.firstName||"", location:A.location||"", city:(loc[0]||"").trim(), state:(loc[1]||"").trim(),
     age:A.age||"", experience:A.experience||"", stage:A.stage||"", whyLearn:A.whyLearn||"",
-    work:A.work||"", budget300:A.budget300||"", weeklyTime:A.weeklyTime||"",
+    incomeSource:A.income||"", budget300:A.budget300||"", weeklyTime:A.weeklyTime||"",
     decision:A.decision==="Not right now"?"Not right now":"Interested", phone:A.phone||""
   };
   try{ if(CONFIG.api) await fetch(CONFIG.api,{method:"POST",mode:"no-cors",credentials:"omit",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(data)}); }catch(e){}
